@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:39+11:00",
+ "generated_at": "2026-12-03T02:13+11:00",
  "source": "open-meteo",
  "calibration": {
   "applied": true,
@@ -35,1299 +35,9 @@
  ],
  "days": [
   {
-   "date": "2026-12-01",
-   "weekday": "Tue",
-   "headline": "A middling day. Offshore is the pick: light winds. Rock holds too. Overall day 57. Top target: Yellowtail kingfish (62).",
-   "summary": {
-    "sunrise": "05:37",
-    "sunset": "19:51",
-    "moon_name": "Last quarter",
-    "moon_illum": 0.61,
-    "tide_events": [
-     {
-      "time": "02:24",
-      "type": "high",
-      "height": 0.41
-     },
-     {
-      "time": "08:00",
-      "type": "low",
-      "height": -0.23
-     },
-     {
-      "time": "14:16",
-      "type": "high",
-      "height": 0.7
-     },
-     {
-      "time": "21:02",
-      "type": "low",
-      "height": -0.46
-     }
-    ],
-    "tide_range": 1.16,
-    "swell_max": 1.5,
-    "swell_period": 8.1,
-    "wind_max_kn": 13.0,
-    "pressure": 1022.1,
-    "pressure_trend": 9.8,
-    "rain_24h": 0.2,
-    "rain_72h": 22.4,
-    "rain_today": 0.1,
-    "sst": 20.9
-   },
-   "tide_curve": [
-    {
-     "t": "00:00",
-     "h": 0.11
-    },
-    {
-     "t": "01:00",
-     "h": 0.31
-    },
-    {
-     "t": "02:00",
-     "h": 0.4
-    },
-    {
-     "t": "03:00",
-     "h": 0.39
-    },
-    {
-     "t": "04:00",
-     "h": 0.28
-    },
-    {
-     "t": "05:00",
-     "h": 0.12
-    },
-    {
-     "t": "06:00",
-     "h": -0.05
-    },
-    {
-     "t": "07:00",
-     "h": -0.18
-    },
-    {
-     "t": "08:00",
-     "h": -0.23
-    },
-    {
-     "t": "09:00",
-     "h": -0.18
-    },
-    {
-     "t": "10:00",
-     "h": -0.03
-    },
-    {
-     "t": "11:00",
-     "h": 0.19
-    },
-    {
-     "t": "12:00",
-     "h": 0.41
-    },
-    {
-     "t": "13:00",
-     "h": 0.6
-    },
-    {
-     "t": "14:00",
-     "h": 0.7
-    },
-    {
-     "t": "15:00",
-     "h": 0.67
-    },
-    {
-     "t": "16:00",
-     "h": 0.52
-    },
-    {
-     "t": "17:00",
-     "h": 0.3
-    },
-    {
-     "t": "18:00",
-     "h": 0.03
-    },
-    {
-     "t": "19:00",
-     "h": -0.22
-    },
-    {
-     "t": "20:00",
-     "h": -0.4
-    },
-    {
-     "t": "21:00",
-     "h": -0.46
-    },
-    {
-     "t": "22:00",
-     "h": -0.41
-    },
-    {
-     "t": "23:00",
-     "h": -0.25
-    }
-   ],
-   "environments": [
-    {
-     "id": "rock",
-     "name": "Rock",
-     "tagline": "Ledges and headland washes",
-     "tag": "LEDGES & WASHES",
-     "score": 59,
-     "session_mean": 57,
-     "best_session": "dusk",
-     "calibrated": 59,
-     "rank_score": 61,
-     "raw_median": 62.0,
-     "reason": "Workable wash; pressure swinging hard after a change. A small tide is taking the edge off today.",
-     "label": "Good",
-     "best_window": "5pm\u20138pm",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "0.9 m swell",
-       "subscore": 85,
-       "weight_pct": 30,
-       "evidence": "strong",
-       "note": "workable wash"
-      },
-      {
-       "metric": "pressure_trend",
-       "label": "Pressure trend (24h)",
-       "value": "+9.8 hPa/24h",
-       "subscore": 23,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "pressure swinging hard after a change"
-      },
-      {
-       "metric": "swell_period_s",
-       "label": "Swell period",
-       "value": "9 s period",
-       "subscore": 69,
-       "weight_pct": 8,
-       "evidence": "strong",
-       "note": "manageable period"
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1020 hPa",
-       "subscore": 73,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "settled high pressure"
-      },
-      {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "day",
-       "subscore": 58,
-       "weight_pct": 14,
-       "evidence": "strong",
-       "note": ""
-      }
-     ]
-    },
-    {
-     "id": "beach",
-     "name": "Beach",
-     "tagline": "Gutters, banks and the surf zone",
-     "tag": "GUTTERS & BANKS",
-     "score": 57,
-     "session_mean": 52,
-     "best_session": "dawn",
-     "calibrated": 60,
-     "rank_score": 59,
-     "raw_median": 57.0,
-     "reason": "Workable wash; low light; prime feeding window. A small tide is taking the edge off today.",
-     "label": "Good",
-     "best_window": "5am\u20138am",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "1.3 m swell",
-       "subscore": 78,
-       "weight_pct": 24,
-       "evidence": "strong",
-       "note": "workable wash"
-      },
-      {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "dawn",
-       "subscore": 71,
-       "weight_pct": 16,
-       "evidence": "strong",
-       "note": "low light; prime feeding window"
-      },
-      {
-       "metric": "wind_onshore_kn",
-       "label": "Onshore wind",
-       "value": "+2 kn onshore",
-       "subscore": 66,
-       "weight_pct": 15,
-       "evidence": "moderate",
-       "note": "onshore breeze stirring the wash"
-      },
-      {
-       "metric": "pressure_trend",
-       "label": "Pressure trend (24h)",
-       "value": "+9.8 hPa/24h",
-       "subscore": 23,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "pressure swinging hard after a change"
-      },
-      {
-       "metric": "swell_period_s",
-       "label": "Swell period",
-       "value": "8 s period",
-       "subscore": 65,
-       "weight_pct": 8,
-       "evidence": "strong",
-       "note": "manageable period"
-      }
-     ]
-    },
-    {
-     "id": "estuary",
-     "name": "Estuary",
-     "tagline": "Rivers, bays and the brackish reaches",
-     "tag": "RIVERS & REACHES",
-     "score": 57,
-     "session_mean": 54,
-     "best_session": "dawn",
-     "calibrated": 61,
-     "rank_score": 59,
-     "raw_median": 58.0,
-     "reason": "Runoff has coloured the water nicely; light winds. Dead neap tide is holding the whole day back.",
-     "label": "Good",
-     "best_window": "5am\u20138am",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "rain_72h",
-       "label": "Rain (72h)",
-       "value": "22 mm/72h",
-       "subscore": 77,
-       "weight_pct": 24,
-       "evidence": "moderate",
-       "note": "runoff has coloured the water nicely"
-      },
-      {
-       "metric": "wind_kn",
-       "label": "Wind speed",
-       "value": "3 kn",
-       "subscore": 77,
-       "weight_pct": 12,
-       "evidence": "strong",
-       "note": "light winds"
-      },
-      {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "dawn",
-       "subscore": 70,
-       "weight_pct": 14,
-       "evidence": "strong",
-       "note": "low light; prime feeding window"
-      },
-      {
-       "metric": "pressure_trend",
-       "label": "Pressure trend (24h)",
-       "value": "+9.8 hPa/24h",
-       "subscore": 23,
-       "weight_pct": 7,
-       "evidence": "moderate",
-       "note": "pressure swinging hard after a change"
-      },
-      {
-       "metric": "sst_c",
-       "label": "Water temp",
-       "value": "20.8 \u00b0C water",
-       "subscore": 75,
-       "weight_pct": 6,
-       "evidence": "strong",
-       "note": "water temp in the zone"
-      }
-     ]
-    },
-    {
-     "id": "harbour",
-     "name": "Harbour & wharf",
-     "tagline": "Structure, pylons and deep protected water",
-     "tag": "PYLONS & EDGES",
-     "score": 56,
-     "session_mean": 52,
-     "best_session": "dawn",
-     "calibrated": 58,
-     "rank_score": 58,
-     "raw_median": 61.0,
-     "reason": "Low light; prime feeding window; light winds. Dead neap tide is holding the whole day back.",
-     "label": "Good",
-     "best_window": "5am\u20138am",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "dawn",
-       "subscore": 74,
-       "weight_pct": 16,
-       "evidence": "strong",
-       "note": "low light; prime feeding window"
-      },
-      {
-       "metric": "wind_kn",
-       "label": "Wind speed",
-       "value": "3 kn",
-       "subscore": 79,
-       "weight_pct": 13,
-       "evidence": "strong",
-       "note": "light winds"
-      },
-      {
-       "metric": "sst_c",
-       "label": "Water temp",
-       "value": "20.8 \u00b0C water",
-       "subscore": 77,
-       "weight_pct": 11,
-       "evidence": "strong",
-       "note": "water temp in the zone"
-      },
-      {
-       "metric": "pressure_trend",
-       "label": "Pressure trend (24h)",
-       "value": "+9.8 hPa/24h",
-       "subscore": 23,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "pressure swinging hard after a change"
-      },
-      {
-       "metric": "tide_range",
-       "label": "Tidal range",
-       "value": "1.2 m range",
-       "subscore": 55,
-       "weight_pct": 23,
-       "evidence": "strong",
-       "note": ""
-      }
-     ]
-    },
-    {
-     "id": "boat",
-     "name": "Boat & offshore",
-     "tagline": "Outside the Heads; reefs, FADs and open water",
-     "tag": "REEFS & OPEN WATER",
-     "score": 70,
-     "session_mean": 69,
-     "best_session": "midday",
-     "calibrated": 56,
-     "rank_score": 73,
-     "raw_median": 71.0,
-     "reason": "Light winds; workable wash.",
-     "label": "Fair",
-     "best_window": "11am\u20132pm",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "wind_kn",
-       "label": "Wind speed",
-       "value": "5 kn",
-       "subscore": 87,
-       "weight_pct": 23,
-       "evidence": "strong",
-       "note": "light winds"
-      },
-      {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "1.0 m swell",
-       "subscore": 74,
-       "weight_pct": 29,
-       "evidence": "strong",
-       "note": "workable wash"
-      },
-      {
-       "metric": "sst_c",
-       "label": "Water temp",
-       "value": "20.9 \u00b0C water",
-       "subscore": 77,
-       "weight_pct": 12,
-       "evidence": "strong",
-       "note": "water temp in the zone"
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1024 hPa",
-       "subscore": 71,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "settled high pressure"
-      },
-      {
-       "metric": "pressure_trend",
-       "label": "Pressure trend (24h)",
-       "value": "+9.8 hPa/24h",
-       "subscore": 25,
-       "weight_pct": 5,
-       "evidence": "moderate",
-       "note": "pressure swinging hard after a change"
-      }
-     ]
-    }
-   ],
-   "species": [
-    {
-     "id": "kingfish",
-     "name": "Yellowtail kingfish",
-     "tag": "HARBOUR REEFS",
-     "score": 62,
-     "session_mean": 59,
-     "best_session": "dawn",
-     "calibrated": 63,
-     "label": "Good",
-     "environment": "boat",
-     "environment_name": "Boat & offshore",
-     "best_window": "5am\u20138am",
-     "reason": "Boat & offshore, 5am\u20138am. Water temp in the zone; peak season. A small tide is taking the edge off today.",
-     "rank_score": 65
-    },
-    {
-     "id": "snapper",
-     "name": "Snapper",
-     "tag": "REEF STRUCTURE",
-     "score": 55,
-     "session_mean": 53,
-     "best_session": "dawn",
-     "calibrated": 58,
-     "label": "Good",
-     "environment": "boat",
-     "environment_name": "Boat & offshore",
-     "best_window": "5am\u20138am",
-     "reason": "Boat & offshore, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 65
-    },
-    {
-     "id": "salmon",
-     "name": "Australian salmon",
-     "tag": "SURF WORKUPS",
-     "score": 59,
-     "session_mean": 57,
-     "best_session": "dawn",
-     "calibrated": 63,
-     "label": "Good",
-     "environment": "beach",
-     "environment_name": "Beach",
-     "best_window": "5am\u20138am",
-     "reason": "Beach, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 60
-    },
-    {
-     "id": "mulloway",
-     "name": "Mulloway (jewfish)",
-     "tag": "ESTUARY HOLES",
-     "score": 57,
-     "session_mean": 54,
-     "best_session": "late_night",
-     "calibrated": 57,
-     "label": "Fair",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "11pm\u20132am",
-     "reason": "Estuary, 11pm\u20132am. Low light; prime feeding window; runoff has coloured the water nicely. A small tide is taking the edge off today.",
-     "rank_score": 59
-    },
-    {
-     "id": "flathead",
-     "name": "Dusky flathead",
-     "tag": "SAND AMBUSH",
-     "score": 55,
-     "session_mean": 55,
-     "best_session": "dawn",
-     "calibrated": 58,
-     "label": "Good",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "5am\u20138am",
-     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
-     "rank_score": 58
-    },
-    {
-     "id": "whiting",
-     "name": "Sand whiting",
-     "tag": "SAND FLATS",
-     "score": 55,
-     "session_mean": 54,
-     "best_session": "midday",
-     "calibrated": 59,
-     "label": "Good",
-     "environment": "beach",
-     "environment_name": "Beach",
-     "best_window": "11am\u20132pm",
-     "reason": "Beach, 11am\u20132pm. Peak season; workable wash. Dead neap tide is holding the whole day back.",
-     "rank_score": 58
-    },
-    {
-     "id": "bream",
-     "name": "Bream",
-     "tag": "HARBOUR STRUCTURE",
-     "score": 54,
-     "session_mean": 52,
-     "best_session": "dawn",
-     "calibrated": 59,
-     "label": "Good",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "5am\u20138am",
-     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
-     "rank_score": 57
-    },
-    {
-     "id": "yakkas",
-     "name": "Yellowtail (yakkas)",
-     "tag": "HARBOUR",
-     "score": 55,
-     "session_mean": 53,
-     "best_session": "dawn",
-     "calibrated": 57,
-     "label": "Fair",
-     "environment": "harbour",
-     "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; light winds. A small tide is taking the edge off today.",
-     "rank_score": 57
-    },
-    {
-     "id": "tailor",
-     "name": "Tailor",
-     "tag": "BEACH GUTTERS",
-     "score": 50,
-     "session_mean": 47,
-     "best_session": "dawn",
-     "calibrated": 53,
-     "label": "Fair",
-     "environment": "beach",
-     "environment_name": "Beach",
-     "best_window": "5am\u20138am",
-     "reason": "Beach, 5am\u20138am. Low light; prime feeding window; workable wash. A small tide is taking the edge off today.",
-     "rank_score": 55
-    },
-    {
-     "id": "squid",
-     "name": "Southern calamari",
-     "tag": "HARBOUR WEED BEDS",
-     "score": 51,
-     "session_mean": 50,
-     "best_session": "dawn",
-     "calibrated": 50,
-     "label": "Fair",
-     "environment": "harbour",
-     "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; light winds. A small tide is taking the edge off today.",
-     "rank_score": 55
-    },
-    {
-     "id": "luderick",
-     "name": "Luderick (blackfish)",
-     "tag": "WEED & LEDGES",
-     "score": 49,
-     "session_mean": 48,
-     "best_session": "midday",
-     "calibrated": 50,
-     "label": "Fair",
-     "environment": "rock",
-     "environment_name": "Rock",
-     "best_window": "11am\u20132pm",
-     "reason": "Rock, 11am\u20132pm. Onshore breeze stirring the wash; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 55
-    },
-    {
-     "id": "trevally",
-     "name": "Silver trevally",
-     "tag": "WHARF PYLONS",
-     "score": 49,
-     "session_mean": 46,
-     "best_session": "dawn",
-     "calibrated": 54,
-     "label": "Fair",
-     "environment": "harbour",
-     "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; pressure swinging hard after a change. Dead neap tide is holding the whole day back.",
-     "rank_score": 54
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "weekday": "Wed",
-   "headline": "Offshore first today: light winds. Rock is workable. Overall day 50. Top target: Snapper (51).",
-   "summary": {
-    "sunrise": "05:37",
-    "sunset": "19:51",
-    "moon_name": "Last quarter",
-    "moon_illum": 0.5,
-    "tide_events": [
-     {
-      "time": "03:30",
-      "type": "high",
-      "height": 0.52
-     },
-     {
-      "time": "09:10",
-      "type": "low",
-      "height": -0.16
-     },
-     {
-      "time": "15:19",
-      "type": "high",
-      "height": 0.67
-     },
-     {
-      "time": "21:53",
-      "type": "low",
-      "height": -0.4
-     }
-    ],
-    "tide_range": 1.06,
-    "swell_max": 0.9,
-    "swell_period": 5.9,
-    "wind_max_kn": 10.0,
-    "pressure": 1016.1,
-    "pressure_trend": -4.5,
-    "rain_24h": 0.0,
-    "rain_72h": 2.2,
-    "rain_today": 0.0,
-    "sst": 20.6
-   },
-   "tide_curve": [
-    {
-     "t": "00:00",
-     "h": -0.02
-    },
-    {
-     "t": "01:00",
-     "h": 0.21
-    },
-    {
-     "t": "02:00",
-     "h": 0.41
-    },
-    {
-     "t": "03:00",
-     "h": 0.51
-    },
-    {
-     "t": "04:00",
-     "h": 0.51
-    },
-    {
-     "t": "05:00",
-     "h": 0.4
-    },
-    {
-     "t": "06:00",
-     "h": 0.24
-    },
-    {
-     "t": "07:00",
-     "h": 0.05
-    },
-    {
-     "t": "08:00",
-     "h": -0.1
-    },
-    {
-     "t": "09:00",
-     "h": -0.16
-    },
-    {
-     "t": "10:00",
-     "h": -0.13
-    },
-    {
-     "t": "11:00",
-     "h": 0.0
-    },
-    {
-     "t": "12:00",
-     "h": 0.19
-    },
-    {
-     "t": "13:00",
-     "h": 0.39
-    },
-    {
-     "t": "14:00",
-     "h": 0.57
-    },
-    {
-     "t": "15:00",
-     "h": 0.66
-    },
-    {
-     "t": "16:00",
-     "h": 0.64
-    },
-    {
-     "t": "17:00",
-     "h": 0.5
-    },
-    {
-     "t": "18:00",
-     "h": 0.29
-    },
-    {
-     "t": "19:00",
-     "h": 0.03
-    },
-    {
-     "t": "20:00",
-     "h": -0.2
-    },
-    {
-     "t": "21:00",
-     "h": -0.35
-    },
-    {
-     "t": "22:00",
-     "h": -0.4
-    },
-    {
-     "t": "23:00",
-     "h": -0.32
-    }
-   ],
-   "environments": [
-    {
-     "id": "rock",
-     "name": "Rock",
-     "tagline": "Ledges and headland washes",
-     "tag": "LEDGES & WASHES",
-     "score": 54,
-     "session_mean": 51,
-     "best_session": "dawn",
-     "calibrated": 54,
-     "rank_score": 56,
-     "raw_median": 62.0,
-     "reason": "Workable wash; low light; prime feeding window. A small tide is taking the edge off today.",
-     "label": "Fair",
-     "best_window": "5am\u20138am",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "0.7 m swell",
-       "subscore": 77,
-       "weight_pct": 30,
-       "evidence": "strong",
-       "note": "workable wash"
-      },
-      {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "dawn",
-       "subscore": 74,
-       "weight_pct": 14,
-       "evidence": "strong",
-       "note": "low light; prime feeding window"
-      },
-      {
-       "metric": "wind_onshore_kn",
-       "label": "Onshore wind",
-       "value": "+1 kn onshore",
-       "subscore": 74,
-       "weight_pct": 10,
-       "evidence": "moderate",
-       "note": "onshore breeze stirring the wash"
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1018 hPa",
-       "subscore": 74,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "settled high pressure"
-      },
-      {
-       "metric": "swell_period_s",
-       "label": "Swell period",
-       "value": "5 s period",
-       "subscore": 60,
-       "weight_pct": 8,
-       "evidence": "strong",
-       "note": ""
-      }
-     ]
-    },
-    {
-     "id": "beach",
-     "name": "Beach",
-     "tagline": "Gutters, banks and the surf zone",
-     "tag": "GUTTERS & BANKS",
-     "score": 47,
-     "session_mean": 43,
-     "best_session": "evening",
-     "calibrated": 49,
-     "rank_score": 48,
-     "raw_median": 57.0,
-     "reason": "Low light; prime feeding window; onshore breeze stirring the wash. A small tide is taking the edge off today.",
-     "label": "Fair",
-     "best_window": "8pm\u201311pm",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "night",
-       "subscore": 69,
-       "weight_pct": 16,
-       "evidence": "strong",
-       "note": "low light; prime feeding window"
-      },
-      {
-       "metric": "wind_onshore_kn",
-       "label": "Onshore wind",
-       "value": "+3 kn onshore",
-       "subscore": 66,
-       "weight_pct": 15,
-       "evidence": "moderate",
-       "note": "onshore breeze stirring the wash"
-      },
-      {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "0.9 m swell",
-       "subscore": 58,
-       "weight_pct": 24,
-       "evidence": "strong",
-       "note": ""
-      },
-      {
-       "metric": "rain_today",
-       "label": "Rain forecast today",
-       "value": "0 mm forecast",
-       "subscore": 68,
-       "weight_pct": 5,
-       "evidence": "moderate",
-       "note": "dry session likely"
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1014 hPa",
-       "subscore": 65,
-       "weight_pct": 5,
-       "evidence": "moderate",
-       "note": "settled high pressure"
-      }
-     ]
-    },
-    {
-     "id": "estuary",
-     "name": "Estuary",
-     "tagline": "Rivers, bays and the brackish reaches",
-     "tag": "RIVERS & REACHES",
-     "score": 46,
-     "session_mean": 43,
-     "best_session": "dawn",
-     "calibrated": 50,
-     "rank_score": 47,
-     "raw_median": 58.0,
-     "reason": "Light winds; low light; prime feeding window. Dead neap tide is holding the whole day back.",
-     "label": "Fair",
-     "best_window": "5am\u20138am",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "wind_kn",
-       "label": "Wind speed",
-       "value": "5 kn",
-       "subscore": 75,
-       "weight_pct": 12,
-       "evidence": "strong",
-       "note": "light winds"
-      },
-      {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "dawn",
-       "subscore": 70,
-       "weight_pct": 14,
-       "evidence": "strong",
-       "note": "low light; prime feeding window"
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1018 hPa",
-       "subscore": 76,
-       "weight_pct": 7,
-       "evidence": "moderate",
-       "note": "settled high pressure"
-      },
-      {
-       "metric": "sst_c",
-       "label": "Water temp",
-       "value": "20.6 \u00b0C water",
-       "subscore": 75,
-       "weight_pct": 6,
-       "evidence": "strong",
-       "note": "water temp in the zone"
-      },
-      {
-       "metric": "tide_speed",
-       "label": "Tide flow",
-       "value": "flow 71% of peak",
-       "subscore": 72,
-       "weight_pct": 6,
-       "evidence": "strong",
-       "note": "water moving hard"
-      }
-     ]
-    },
-    {
-     "id": "harbour",
-     "name": "Harbour & wharf",
-     "tagline": "Structure, pylons and deep protected water",
-     "tag": "PYLONS & EDGES",
-     "score": 50,
-     "session_mean": 47,
-     "best_session": "dawn",
-     "calibrated": 52,
-     "rank_score": 51,
-     "raw_median": 61.0,
-     "reason": "Low light; prime feeding window; light winds. Dead neap tide is holding the whole day back.",
-     "label": "Fair",
-     "best_window": "5am\u20138am",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "dawn",
-       "subscore": 74,
-       "weight_pct": 16,
-       "evidence": "strong",
-       "note": "low light; prime feeding window"
-      },
-      {
-       "metric": "wind_kn",
-       "label": "Wind speed",
-       "value": "5 kn",
-       "subscore": 76,
-       "weight_pct": 13,
-       "evidence": "strong",
-       "note": "light winds"
-      },
-      {
-       "metric": "sst_c",
-       "label": "Water temp",
-       "value": "20.6 \u00b0C water",
-       "subscore": 76,
-       "weight_pct": 11,
-       "evidence": "strong",
-       "note": "water temp in the zone"
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1018 hPa",
-       "subscore": 74,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "settled high pressure"
-      },
-      {
-       "metric": "rain_72h",
-       "label": "Rain (72h)",
-       "value": "2 mm/72h",
-       "subscore": 65,
-       "weight_pct": 8,
-       "evidence": "moderate",
-       "note": "runoff has coloured the water nicely"
-      }
-     ]
-    },
-    {
-     "id": "boat",
-     "name": "Boat & offshore",
-     "tagline": "Outside the Heads; reefs, FADs and open water",
-     "tag": "REEFS & OPEN WATER",
-     "score": 74,
-     "session_mean": 71,
-     "best_session": "dawn",
-     "calibrated": 67,
-     "rank_score": 80,
-     "raw_median": 71.0,
-     "reason": "Light winds; workable wash.",
-     "label": "Good",
-     "best_window": "5am\u20138am",
-     "safety_flag": false,
-     "safety_message": null,
-     "drivers": [
-      {
-       "metric": "wind_kn",
-       "label": "Wind speed",
-       "value": "5 kn",
-       "subscore": 88,
-       "weight_pct": 23,
-       "evidence": "strong",
-       "note": "light winds"
-      },
-      {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "0.7 m swell",
-       "subscore": 80,
-       "weight_pct": 29,
-       "evidence": "strong",
-       "note": "workable wash"
-      },
-      {
-       "metric": "sst_c",
-       "label": "Water temp",
-       "value": "20.6 \u00b0C water",
-       "subscore": 76,
-       "weight_pct": 12,
-       "evidence": "strong",
-       "note": "water temp in the zone"
-      },
-      {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "dawn",
-       "subscore": 76,
-       "weight_pct": 10,
-       "evidence": "strong",
-       "note": "low light; prime feeding window"
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1018 hPa",
-       "subscore": 76,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "settled high pressure"
-      }
-     ]
-    }
-   ],
-   "species": [
-    {
-     "id": "snapper",
-     "name": "Snapper",
-     "tag": "REEF STRUCTURE",
-     "score": 51,
-     "session_mean": 49,
-     "best_session": "dawn",
-     "calibrated": 53,
-     "label": "Fair",
-     "environment": "boat",
-     "environment_name": "Boat & offshore",
-     "best_window": "5am\u20138am",
-     "reason": "Boat & offshore, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 66
-    },
-    {
-     "id": "kingfish",
-     "name": "Yellowtail kingfish",
-     "tag": "HARBOUR REEFS",
-     "score": 56,
-     "session_mean": 54,
-     "best_session": "dawn",
-     "calibrated": 58,
-     "label": "Good",
-     "environment": "boat",
-     "environment_name": "Boat & offshore",
-     "best_window": "5am\u20138am",
-     "reason": "Boat & offshore, 5am\u20138am. Water temp in the zone; peak season. A small tide is taking the edge off today.",
-     "rank_score": 65
-    },
-    {
-     "id": "squid",
-     "name": "Southern calamari",
-     "tag": "HARBOUR WEED BEDS",
-     "score": 54,
-     "session_mean": 52,
-     "best_session": "dawn",
-     "calibrated": 54,
-     "label": "Fair",
-     "environment": "harbour",
-     "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Runoff has coloured the water nicely; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 53
-    },
-    {
-     "id": "yakkas",
-     "name": "Yellowtail (yakkas)",
-     "tag": "HARBOUR",
-     "score": 52,
-     "session_mean": 51,
-     "best_session": "dawn",
-     "calibrated": 53,
-     "label": "Fair",
-     "environment": "harbour",
-     "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; runoff has coloured the water nicely. A small tide is taking the edge off today.",
-     "rank_score": 52
-    },
-    {
-     "id": "luderick",
-     "name": "Luderick (blackfish)",
-     "tag": "WEED & LEDGES",
-     "score": 47,
-     "session_mean": 47,
-     "best_session": "midday",
-     "calibrated": 48,
-     "label": "Fair",
-     "environment": "rock",
-     "environment_name": "Rock",
-     "best_window": "11am\u20132pm",
-     "reason": "Rock, 11am\u20132pm. Onshore breeze stirring the wash; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 52
-    },
-    {
-     "id": "salmon",
-     "name": "Australian salmon",
-     "tag": "SURF WORKUPS",
-     "score": 52,
-     "session_mean": 50,
-     "best_session": "dawn",
-     "calibrated": 55,
-     "label": "Fair",
-     "environment": "beach",
-     "environment_name": "Beach",
-     "best_window": "5am\u20138am",
-     "reason": "Beach, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 51
-    },
-    {
-     "id": "flathead",
-     "name": "Dusky flathead",
-     "tag": "SAND AMBUSH",
-     "score": 49,
-     "session_mean": 48,
-     "best_session": "dawn",
-     "calibrated": 52,
-     "label": "Fair",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "5am\u20138am",
-     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
-     "rank_score": 49
-    },
-    {
-     "id": "whiting",
-     "name": "Sand whiting",
-     "tag": "SAND FLATS",
-     "score": 49,
-     "session_mean": 48,
-     "best_session": "dawn",
-     "calibrated": 53,
-     "label": "Fair",
-     "environment": "beach",
-     "environment_name": "Beach",
-     "best_window": "5am\u20138am",
-     "reason": "Beach, 5am\u20138am. Peak season; workable wash. Dead neap tide is holding the whole day back.",
-     "rank_score": 49
-    },
-    {
-     "id": "mulloway",
-     "name": "Mulloway (jewfish)",
-     "tag": "ESTUARY HOLES",
-     "score": 48,
-     "session_mean": 44,
-     "best_session": "late_night",
-     "calibrated": 48,
-     "label": "Fair",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "11pm\u20132am",
-     "reason": "Estuary, 11pm\u20132am. Low light; prime feeding window; water temp in the zone. A small tide is taking the edge off today.",
-     "rank_score": 48
-    },
-    {
-     "id": "bream",
-     "name": "Bream",
-     "tag": "HARBOUR STRUCTURE",
-     "score": 48,
-     "session_mean": 46,
-     "best_session": "dawn",
-     "calibrated": 52,
-     "label": "Fair",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "5am\u20138am",
-     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
-     "rank_score": 48
-    },
-    {
-     "id": "trevally",
-     "name": "Silver trevally",
-     "tag": "WHARF PYLONS",
-     "score": 44,
-     "session_mean": 42,
-     "best_session": "dawn",
-     "calibrated": 49,
-     "label": "Fair",
-     "environment": "harbour",
-     "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; settled high pressure. Dead neap tide is holding the whole day back.",
-     "rank_score": 48
-    },
-    {
-     "id": "tailor",
-     "name": "Tailor",
-     "tag": "BEACH GUTTERS",
-     "score": 43,
-     "session_mean": 41,
-     "best_session": "dawn",
-     "calibrated": 46,
-     "label": "Fair",
-     "environment": "beach",
-     "environment_name": "Beach",
-     "best_window": "5am\u20138am",
-     "reason": "Beach, 5am\u20138am. Low light; prime feeding window; off season. A small tide is taking the edge off today.",
-     "rank_score": 46
-    }
-   ]
-  },
-  {
    "date": "2026-12-03",
    "weekday": "Thu",
-   "headline": "Offshore first today: light winds. Rock is workable. Overall day 40. Top target: Snapper (42).",
+   "headline": "Offshore first today: light winds. Rock is workable. Overall day 41. Top target: Snapper (43).",
    "summary": {
     "sunrise": "05:37",
     "sunset": "19:52",
@@ -1335,19 +45,19 @@
     "moon_illum": 0.4,
     "tide_events": [
      {
-      "time": "04:24",
+      "time": "04:20",
       "type": "high",
-      "height": 0.62
+      "height": 0.63
      },
      {
       "time": "10:23",
       "type": "low",
-      "height": -0.17
+      "height": -0.16
      },
      {
-      "time": "16:19",
+      "time": "16:15",
       "type": "high",
-      "height": 0.6
+      "height": 0.59
      },
      {
       "time": "22:35",
@@ -1355,16 +65,16 @@
       "height": -0.35
      }
     ],
-    "tide_range": 0.95,
-    "swell_max": 1.0,
-    "swell_period": 5.3,
-    "wind_max_kn": 9.0,
-    "pressure": 1013.0,
+    "tide_range": 0.96,
+    "swell_max": 1.1,
+    "swell_period": 5.4,
+    "wind_max_kn": 10.0,
+    "pressure": 1012.6,
     "pressure_trend": -3.7,
     "rain_24h": 0.0,
     "rain_72h": 0.2,
     "rain_today": 0.0,
-    "sst": 20.6
+    "sst": 20.8
    },
    "tide_curve": [
     {
@@ -1385,7 +95,7 @@
     },
     {
      "t": "04:00",
-     "h": 0.61
+     "h": 0.62
     },
     {
      "t": "05:00",
@@ -1393,7 +103,7 @@
     },
     {
      "t": "06:00",
-     "h": 0.47
+     "h": 0.48
     },
     {
      "t": "07:00",
@@ -1401,27 +111,27 @@
     },
     {
      "t": "08:00",
-     "h": 0.08
+     "h": 0.09
     },
     {
      "t": "09:00",
-     "h": -0.08
+     "h": -0.07
     },
     {
      "t": "10:00",
-     "h": -0.16
-    },
-    {
-     "t": "11:00",
      "h": -0.15
     },
     {
+     "t": "11:00",
+     "h": -0.14
+    },
+    {
      "t": "12:00",
-     "h": -0.04
+     "h": -0.03
     },
     {
      "t": "13:00",
-     "h": 0.13
+     "h": 0.14
     },
     {
      "t": "14:00",
@@ -1437,11 +147,11 @@
     },
     {
      "t": "17:00",
-     "h": 0.57
+     "h": 0.56
     },
     {
      "t": "18:00",
-     "h": 0.44
+     "h": 0.43
     },
     {
      "t": "19:00",
@@ -1453,7 +163,7 @@
     },
     {
      "t": "21:00",
-     "h": -0.2
+     "h": -0.21
     },
     {
      "t": "22:00",
@@ -1470,11 +180,11 @@
      "name": "Rock",
      "tagline": "Ledges and headland washes",
      "tag": "LEDGES & WASHES",
-     "score": 48,
-     "session_mean": 44,
+     "score": 49,
+     "session_mean": 45,
      "best_session": "dawn",
-     "calibrated": 48,
-     "rank_score": 49,
+     "calibrated": 49,
+     "rank_score": 50,
      "raw_median": 62.0,
      "reason": "Workable wash; low light; prime feeding window. A small tide is taking the edge off today.",
      "label": "Fair",
@@ -1512,8 +222,8 @@
       {
        "metric": "pressure",
        "label": "Barometric pressure",
-       "value": "1015 hPa",
-       "subscore": 71,
+       "value": "1014 hPa",
+       "subscore": 69,
        "weight_pct": 6,
        "evidence": "moderate",
        "note": "settled high pressure"
@@ -1521,7 +231,7 @@
       {
        "metric": "swell_period_s",
        "label": "Swell period",
-       "value": "6 s period",
+       "value": "5 s period",
        "subscore": 63,
        "weight_pct": 8,
        "evidence": "strong",
@@ -1534,11 +244,11 @@
      "name": "Beach",
      "tagline": "Gutters, banks and the surf zone",
      "tag": "GUTTERS & BANKS",
-     "score": 40,
-     "session_mean": 36,
+     "score": 41,
+     "session_mean": 37,
      "best_session": "dawn",
-     "calibrated": 41,
-     "rank_score": 41,
+     "calibrated": 42,
+     "rank_score": 42,
      "raw_median": 57.0,
      "reason": "Low light; prime feeding window; small neap tides, little water movement. A small tide is taking the edge off today.",
      "label": "Fair",
@@ -1559,7 +269,7 @@
        "metric": "swell_m",
        "label": "Swell height",
        "value": "0.9 m swell",
-       "subscore": 59,
+       "subscore": 60,
        "weight_pct": 24,
        "evidence": "strong",
        "note": ""
@@ -1568,7 +278,7 @@
        "metric": "wind_onshore_kn",
        "label": "Onshore wind",
        "value": "-2 kn onshore",
-       "subscore": 59,
+       "subscore": 60,
        "weight_pct": 15,
        "evidence": "moderate",
        "note": ""
@@ -1576,20 +286,20 @@
       {
        "metric": "tide_range",
        "label": "Tidal range",
-       "value": "0.9 m range",
+       "value": "1.0 m range",
        "subscore": 44,
        "weight_pct": 16,
        "evidence": "strong",
        "note": "small neap tides, little water movement"
       },
       {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1015 hPa",
-       "subscore": 67,
+       "metric": "rain_today",
+       "label": "Rain forecast today",
+       "value": "0 mm forecast",
+       "subscore": 68,
        "weight_pct": 5,
        "evidence": "moderate",
-       "note": "settled high pressure"
+       "note": "dry session likely"
       }
      ]
     },
@@ -1613,8 +323,8 @@
       {
        "metric": "wind_kn",
        "label": "Wind speed",
-       "value": "5 kn",
-       "subscore": 75,
+       "value": "3 kn",
+       "subscore": 76,
        "weight_pct": 12,
        "evidence": "strong",
        "note": "light winds"
@@ -1640,20 +350,20 @@
       {
        "metric": "sst_c",
        "label": "Water temp",
-       "value": "20.4 \u00b0C water",
+       "value": "20.5 \u00b0C water",
        "subscore": 75,
        "weight_pct": 6,
        "evidence": "strong",
        "note": "water temp in the zone"
       },
       {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1015 hPa",
+       "metric": "tide_speed",
+       "label": "Tide flow",
+       "value": "flow 66% of peak",
        "subscore": 66,
-       "weight_pct": 7,
-       "evidence": "moderate",
-       "note": "settled high pressure"
+       "weight_pct": 6,
+       "evidence": "strong",
+       "note": "water moving hard"
       }
      ]
     },
@@ -1662,11 +372,11 @@
      "name": "Harbour & wharf",
      "tagline": "Structure, pylons and deep protected water",
      "tag": "PYLONS & EDGES",
-     "score": 40,
-     "session_mean": 38,
+     "score": 41,
+     "session_mean": 39,
      "best_session": "dawn",
-     "calibrated": 42,
-     "rank_score": 41,
+     "calibrated": 43,
+     "rank_score": 42,
      "raw_median": 61.0,
      "reason": "Low light; prime feeding window; light winds. Dead neap tide is holding the whole day back.",
      "label": "Fair",
@@ -1686,8 +396,8 @@
       {
        "metric": "wind_kn",
        "label": "Wind speed",
-       "value": "5 kn",
-       "subscore": 77,
+       "value": "3 kn",
+       "subscore": 78,
        "weight_pct": 13,
        "evidence": "strong",
        "note": "light winds"
@@ -1695,7 +405,7 @@
       {
        "metric": "sst_c",
        "label": "Water temp",
-       "value": "20.4 \u00b0C water",
+       "value": "20.5 \u00b0C water",
        "subscore": 76,
        "weight_pct": 11,
        "evidence": "strong",
@@ -1741,8 +451,8 @@
       {
        "metric": "wind_kn",
        "label": "Wind speed",
-       "value": "5 kn",
-       "subscore": 89,
+       "value": "3 kn",
+       "subscore": 90,
        "weight_pct": 23,
        "evidence": "strong",
        "note": "light winds"
@@ -1759,7 +469,7 @@
       {
        "metric": "sst_c",
        "label": "Water temp",
-       "value": "20.4 \u00b0C water",
+       "value": "20.5 \u00b0C water",
        "subscore": 76,
        "weight_pct": 12,
        "evidence": "strong",
@@ -1777,7 +487,7 @@
       {
        "metric": "swell_period_s",
        "label": "Swell period",
-       "value": "6 s period",
+       "value": "5 s period",
        "subscore": 36,
        "weight_pct": 8,
        "evidence": "strong",
@@ -1791,10 +501,10 @@
      "id": "snapper",
      "name": "Snapper",
      "tag": "REEF STRUCTURE",
-     "score": 42,
+     "score": 43,
      "session_mean": 42,
      "best_session": "evening",
-     "calibrated": 42,
+     "calibrated": 44,
      "label": "Fair",
      "environment": "boat",
      "environment_name": "Boat & offshore",
@@ -1806,16 +516,46 @@
      "id": "kingfish",
      "name": "Yellowtail kingfish",
      "tag": "HARBOUR REEFS",
-     "score": 47,
-     "session_mean": 46,
+     "score": 48,
+     "session_mean": 47,
      "best_session": "dawn",
-     "calibrated": 50,
+     "calibrated": 51,
      "label": "Fair",
      "environment": "boat",
      "environment_name": "Boat & offshore",
      "best_window": "5am\u20138am",
      "reason": "Boat & offshore, 5am\u20138am. Water temp in the zone; peak season. A small tide is taking the edge off today.",
      "rank_score": 60
+    },
+    {
+     "id": "squid",
+     "name": "Southern calamari",
+     "tag": "HARBOUR WEED BEDS",
+     "score": 47,
+     "session_mean": 45,
+     "best_session": "dawn",
+     "calibrated": 45,
+     "label": "Fair",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Runoff has coloured the water nicely; low light; prime feeding window. A small tide is taking the edge off today.",
+     "rank_score": 45
+    },
+    {
+     "id": "salmon",
+     "name": "Australian salmon",
+     "tag": "SURF WORKUPS",
+     "score": 46,
+     "session_mean": 44,
+     "best_session": "dawn",
+     "calibrated": 48,
+     "label": "Fair",
+     "environment": "beach",
+     "environment_name": "Beach",
+     "best_window": "5am\u20138am",
+     "reason": "Beach, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
+     "rank_score": 45
     },
     {
      "id": "luderick",
@@ -1833,71 +573,41 @@
      "rank_score": 45
     },
     {
-     "id": "squid",
-     "name": "Southern calamari",
-     "tag": "HARBOUR WEED BEDS",
-     "score": 46,
-     "session_mean": 45,
+     "id": "yakkas",
+     "name": "Yellowtail (yakkas)",
+     "tag": "HARBOUR",
+     "score": 45,
+     "session_mean": 44,
      "best_session": "dawn",
      "calibrated": 44,
      "label": "Fair",
      "environment": "harbour",
      "environment_name": "Harbour & wharf",
      "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Runoff has coloured the water nicely; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 44
-    },
-    {
-     "id": "salmon",
-     "name": "Australian salmon",
-     "tag": "SURF WORKUPS",
-     "score": 45,
-     "session_mean": 43,
-     "best_session": "dawn",
-     "calibrated": 46,
-     "label": "Fair",
-     "environment": "beach",
-     "environment_name": "Beach",
-     "best_window": "5am\u20138am",
-     "reason": "Beach, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 44
-    },
-    {
-     "id": "yakkas",
-     "name": "Yellowtail (yakkas)",
-     "tag": "HARBOUR",
-     "score": 44,
-     "session_mean": 43,
-     "best_session": "dawn",
-     "calibrated": 43,
-     "label": "Fair",
-     "environment": "harbour",
-     "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
      "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; runoff has coloured the water nicely. A small tide is taking the edge off today.",
-     "rank_score": 43
+     "rank_score": 44
     },
     {
      "id": "whiting",
      "name": "Sand whiting",
      "tag": "SAND FLATS",
-     "score": 40,
+     "score": 41,
      "session_mean": 40,
      "best_session": "dawn",
-     "calibrated": 43,
+     "calibrated": 44,
      "label": "Fair",
      "environment": "beach",
      "environment_name": "Beach",
      "best_window": "5am\u20138am",
      "reason": "Beach, 5am\u20138am. Peak season; workable wash. Dead neap tide is holding the whole day back.",
-     "rank_score": 41
+     "rank_score": 42
     },
     {
      "id": "mulloway",
      "name": "Mulloway (jewfish)",
      "tag": "ESTUARY HOLES",
      "score": 41,
-     "session_mean": 37,
+     "session_mean": 38,
      "best_session": "evening",
      "calibrated": 40,
      "label": "Fair",
@@ -1911,15 +621,45 @@
      "id": "tailor",
      "name": "Tailor",
      "tag": "BEACH GUTTERS",
-     "score": 37,
-     "session_mean": 35,
+     "score": 38,
+     "session_mean": 36,
      "best_session": "dawn",
-     "calibrated": 38,
-     "label": "Poor",
+     "calibrated": 40,
+     "label": "Fair",
      "environment": "beach",
      "environment_name": "Beach",
      "best_window": "5am\u20138am",
      "reason": "Beach, 5am\u20138am. Low light; prime feeding window; off season. A small tide is taking the edge off today.",
+     "rank_score": 40
+    },
+    {
+     "id": "flathead",
+     "name": "Dusky flathead",
+     "tag": "SAND AMBUSH",
+     "score": 40,
+     "session_mean": 40,
+     "best_session": "dawn",
+     "calibrated": 43,
+     "label": "Fair",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "5am\u20138am",
+     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
+     "rank_score": 40
+    },
+    {
+     "id": "bream",
+     "name": "Bream",
+     "tag": "HARBOUR STRUCTURE",
+     "score": 39,
+     "session_mean": 38,
+     "best_session": "dawn",
+     "calibrated": 43,
+     "label": "Fair",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "5am\u20138am",
+     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
      "rank_score": 39
     },
     {
@@ -1927,7 +667,7 @@
      "name": "Silver trevally",
      "tag": "WHARF PYLONS",
      "score": 36,
-     "session_mean": 34,
+     "session_mean": 35,
      "best_session": "dawn",
      "calibrated": 41,
      "label": "Fair",
@@ -1936,43 +676,13 @@
      "best_window": "5am\u20138am",
      "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; light winds. Dead neap tide is holding the whole day back.",
      "rank_score": 39
-    },
-    {
-     "id": "flathead",
-     "name": "Dusky flathead",
-     "tag": "SAND AMBUSH",
-     "score": 39,
-     "session_mean": 39,
-     "best_session": "dawn",
-     "calibrated": 42,
-     "label": "Fair",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "5am\u20138am",
-     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
-     "rank_score": 39
-    },
-    {
-     "id": "bream",
-     "name": "Bream",
-     "tag": "HARBOUR STRUCTURE",
-     "score": 38,
-     "session_mean": 37,
-     "best_session": "dawn",
-     "calibrated": 42,
-     "label": "Fair",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "5am\u20138am",
-     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
-     "rank_score": 38
     }
    ]
   },
   {
    "date": "2026-12-04",
    "weekday": "Fri",
-   "headline": "Offshore first today: workable wash. Rock is workable. Overall day 48. Top target: Snapper (49).",
+   "headline": "A middling day. Offshore is the pick: workable wash. Rock is workable. Overall day 48. Top target: Yellowtail kingfish (55).",
    "summary": {
     "sunrise": "05:37",
     "sunset": "19:53",
@@ -1982,34 +692,34 @@
      {
       "time": "05:11",
       "type": "high",
-      "height": 0.74
+      "height": 0.75
      },
      {
       "time": "11:30",
       "type": "low",
-      "height": -0.16
+      "height": -0.15
      },
      {
-      "time": "17:13",
+      "time": "17:10",
       "type": "high",
-      "height": 0.55
+      "height": 0.57
      },
      {
-      "time": "23:19",
+      "time": "23:20",
       "type": "low",
-      "height": -0.32
+      "height": -0.31
      }
     ],
     "tide_range": 1.05,
     "swell_max": 0.9,
-    "swell_period": 5.0,
-    "wind_max_kn": 12.0,
+    "swell_period": 5.3,
+    "wind_max_kn": 11.0,
     "pressure": 1010.9,
-    "pressure_trend": -3.6,
+    "pressure_trend": -3.4,
     "rain_24h": 0.0,
     "rain_72h": 0.0,
     "rain_today": 1.6,
-    "sst": 21.0
+    "sst": 21.1
    },
    "tide_curve": [
     {
@@ -2030,83 +740,83 @@
     },
     {
      "t": "04:00",
-     "h": 0.65
+     "h": 0.66
     },
     {
      "t": "05:00",
-     "h": 0.74
+     "h": 0.75
     },
     {
      "t": "06:00",
-     "h": 0.7
+     "h": 0.71
     },
     {
      "t": "07:00",
-     "h": 0.56
+     "h": 0.57
     },
     {
      "t": "08:00",
-     "h": 0.35
+     "h": 0.36
     },
     {
      "t": "09:00",
-     "h": 0.13
+     "h": 0.14
     },
     {
      "t": "10:00",
-     "h": -0.05
+     "h": -0.04
     },
     {
      "t": "11:00",
-     "h": -0.15
+     "h": -0.14
     },
     {
      "t": "12:00",
-     "h": -0.15
+     "h": -0.14
     },
     {
      "t": "13:00",
-     "h": -0.06
+     "h": -0.04
     },
     {
      "t": "14:00",
-     "h": 0.11
+     "h": 0.13
     },
     {
      "t": "15:00",
-     "h": 0.3
+     "h": 0.32
     },
     {
      "t": "16:00",
-     "h": 0.47
+     "h": 0.49
     },
     {
      "t": "17:00",
-     "h": 0.55
+     "h": 0.57
     },
     {
      "t": "18:00",
-     "h": 0.52
+     "h": 0.53
     },
     {
      "t": "19:00",
-     "h": 0.38
+     "h": 0.39
     },
     {
      "t": "20:00",
-     "h": 0.18
+     "h": 0.2
     },
     {
      "t": "21:00",
-     "h": -0.03
+     "h": -0.01
     },
     {
      "t": "22:00",
-     "h": -0.22
+     "h": -0.2
     },
     {
      "t": "23:00",
-     "h": -0.31
+     "h": -0.3
     }
    ],
    "environments": [
@@ -2115,11 +825,11 @@
      "name": "Rock",
      "tagline": "Ledges and headland washes",
      "tag": "LEDGES & WASHES",
-     "score": 54,
+     "score": 55,
      "session_mean": 51,
      "best_session": "dawn",
-     "calibrated": 54,
-     "rank_score": 56,
+     "calibrated": 55,
+     "rank_score": 57,
      "raw_median": 62.0,
      "reason": "Workable wash; low light; prime feeding window. A small tide is taking the edge off today.",
      "label": "Fair",
@@ -2131,7 +841,7 @@
        "metric": "swell_m",
        "label": "Swell height",
        "value": "0.8 m swell",
-       "subscore": 82,
+       "subscore": 83,
        "weight_pct": 30,
        "evidence": "strong",
        "note": "workable wash"
@@ -2148,7 +858,7 @@
       {
        "metric": "wind_onshore_kn",
        "label": "Onshore wind",
-       "value": "-3 kn onshore",
+       "value": "-6 kn onshore",
        "subscore": 76,
        "weight_pct": 10,
        "evidence": "moderate",
@@ -2158,7 +868,7 @@
        "metric": "swell_period_s",
        "label": "Swell period",
        "value": "5 s period",
-       "subscore": 62,
+       "subscore": 63,
        "weight_pct": 8,
        "evidence": "strong",
        "note": "manageable period"
@@ -2166,8 +876,8 @@
       {
        "metric": "pressure_trend",
        "label": "Pressure trend (24h)",
-       "value": "-3.6 hPa/24h",
-       "subscore": 62,
+       "value": "-3.4 hPa/24h",
+       "subscore": 63,
        "weight_pct": 6,
        "evidence": "moderate",
        "note": "steady glass"
@@ -2185,7 +895,7 @@
      "calibrated": 47,
      "rank_score": 46,
      "raw_median": 57.0,
-     "reason": "Low light; prime feeding window; dry session likely. A small tide is taking the edge off today.",
+     "reason": "Low light; prime feeding window; steady glass. A small tide is taking the edge off today.",
      "label": "Fair",
      "best_window": "5am\u20138am",
      "safety_flag": false,
@@ -2201,22 +911,31 @@
        "note": "low light; prime feeding window"
       },
       {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "0.8 m swell",
+       "subscore": 56,
+       "weight_pct": 24,
+       "evidence": "strong",
+       "note": ""
+      },
+      {
        "metric": "wind_onshore_kn",
        "label": "Onshore wind",
-       "value": "-3 kn onshore",
-       "subscore": 58,
+       "value": "-6 kn onshore",
+       "subscore": 56,
        "weight_pct": 15,
        "evidence": "moderate",
        "note": ""
       },
       {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "0.8 m swell",
-       "subscore": 54,
-       "weight_pct": 24,
-       "evidence": "strong",
-       "note": ""
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "-3.4 hPa/24h",
+       "subscore": 63,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "steady glass"
       },
       {
        "metric": "rain_today",
@@ -2226,15 +945,6 @@
        "weight_pct": 5,
        "evidence": "moderate",
        "note": "dry session likely"
-      },
-      {
-       "metric": "pressure_trend",
-       "label": "Pressure trend (24h)",
-       "value": "-3.6 hPa/24h",
-       "subscore": 62,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "steady glass"
       }
      ]
     },
@@ -2244,7 +954,7 @@
      "tagline": "Rivers, bays and the brackish reaches",
      "tag": "RIVERS & REACHES",
      "score": 44,
-     "session_mean": 42,
+     "session_mean": 41,
      "best_session": "evening",
      "calibrated": 48,
      "rank_score": 45,
@@ -2267,8 +977,8 @@
       {
        "metric": "wind_kn",
        "label": "Wind speed",
-       "value": "1 kn",
-       "subscore": 71,
+       "value": "7 kn",
+       "subscore": 70,
        "weight_pct": 12,
        "evidence": "strong",
        "note": "light winds"
@@ -2294,8 +1004,8 @@
       {
        "metric": "sst_c",
        "label": "Water temp",
-       "value": "21.2 \u00b0C water",
-       "subscore": 75,
+       "value": "21.5 \u00b0C water",
+       "subscore": 74,
        "weight_pct": 6,
        "evidence": "strong",
        "note": "water temp in the zone"
@@ -2313,7 +1023,7 @@
      "calibrated": 50,
      "rank_score": 49,
      "raw_median": 61.0,
-     "reason": "Low light; prime feeding window; light winds. Dead neap tide is holding the whole day back.",
+     "reason": "Low light; prime feeding window; water temp in the zone. Dead neap tide is holding the whole day back.",
      "label": "Fair",
      "best_window": "5am\u20138am",
      "safety_flag": false,
@@ -2329,22 +1039,22 @@
        "note": "low light; prime feeding window"
       },
       {
-       "metric": "wind_kn",
-       "label": "Wind speed",
-       "value": "7 kn",
-       "subscore": 74,
-       "weight_pct": 13,
-       "evidence": "strong",
-       "note": "light winds"
-      },
-      {
        "metric": "sst_c",
        "label": "Water temp",
-       "value": "20.6 \u00b0C water",
+       "value": "20.4 \u00b0C water",
        "subscore": 76,
        "weight_pct": 11,
        "evidence": "strong",
        "note": "water temp in the zone"
+      },
+      {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "9 kn",
+       "subscore": 70,
+       "weight_pct": 13,
+       "evidence": "strong",
+       "note": "light winds"
       },
       {
        "metric": "rain_72h",
@@ -2358,8 +1068,8 @@
       {
        "metric": "pressure_trend",
        "label": "Pressure trend (24h)",
-       "value": "-3.6 hPa/24h",
-       "subscore": 62,
+       "value": "-3.4 hPa/24h",
+       "subscore": 63,
        "weight_pct": 6,
        "evidence": "moderate",
        "note": "steady glass"
@@ -2371,14 +1081,14 @@
      "name": "Boat & offshore",
      "tagline": "Outside the Heads; reefs, FADs and open water",
      "tag": "REEFS & OPEN WATER",
-     "score": 71,
-     "session_mean": 70,
+     "score": 69,
+     "session_mean": 68,
      "best_session": "dawn",
-     "calibrated": 59,
-     "rank_score": 75,
+     "calibrated": 54,
+     "rank_score": 72,
      "raw_median": 71.0,
      "reason": "Workable wash; light winds.",
-     "label": "Good",
+     "label": "Fair",
      "best_window": "5am\u20138am",
      "safety_flag": false,
      "safety_message": null,
@@ -2387,7 +1097,7 @@
        "metric": "swell_m",
        "label": "Swell height",
        "value": "0.8 m swell",
-       "subscore": 79,
+       "subscore": 78,
        "weight_pct": 29,
        "evidence": "strong",
        "note": "workable wash"
@@ -2395,8 +1105,8 @@
       {
        "metric": "wind_kn",
        "label": "Wind speed",
-       "value": "7 kn",
-       "subscore": 85,
+       "value": "9 kn",
+       "subscore": 75,
        "weight_pct": 23,
        "evidence": "strong",
        "note": "light winds"
@@ -2404,7 +1114,7 @@
       {
        "metric": "sst_c",
        "label": "Water temp",
-       "value": "20.6 \u00b0C water",
+       "value": "20.4 \u00b0C water",
        "subscore": 76,
        "weight_pct": 12,
        "evidence": "strong",
@@ -2423,7 +1133,7 @@
        "metric": "swell_period_s",
        "label": "Swell period",
        "value": "5 s period",
-       "subscore": 35,
+       "subscore": 36,
        "weight_pct": 8,
        "evidence": "strong",
        "note": "long-period sets surging through"
@@ -2432,21 +1142,6 @@
     }
    ],
    "species": [
-    {
-     "id": "snapper",
-     "name": "Snapper",
-     "tag": "REEF STRUCTURE",
-     "score": 49,
-     "session_mean": 48,
-     "best_session": "dawn",
-     "calibrated": 51,
-     "label": "Fair",
-     "environment": "boat",
-     "environment_name": "Boat & offshore",
-     "best_window": "5am\u20138am",
-     "reason": "Boat & offshore, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 63
-    },
     {
      "id": "kingfish",
      "name": "Yellowtail kingfish",
@@ -2460,7 +1155,22 @@
      "environment_name": "Boat & offshore",
      "best_window": "5am\u20138am",
      "reason": "Boat & offshore, 5am\u20138am. Water temp in the zone; peak season. A small tide is taking the edge off today.",
-     "rank_score": 62
+     "rank_score": 61
+    },
+    {
+     "id": "snapper",
+     "name": "Snapper",
+     "tag": "REEF STRUCTURE",
+     "score": 49,
+     "session_mean": 48,
+     "best_session": "dawn",
+     "calibrated": 51,
+     "label": "Fair",
+     "environment": "boat",
+     "environment_name": "Boat & offshore",
+     "best_window": "5am\u20138am",
+     "reason": "Boat & offshore, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
+     "rank_score": 61
     },
     {
      "id": "squid",
@@ -2468,13 +1178,28 @@
      "tag": "HARBOUR WEED BEDS",
      "score": 53,
      "session_mean": 52,
-     "best_session": "dawn",
+     "best_session": "evening",
      "calibrated": 52,
      "label": "Fair",
      "environment": "harbour",
      "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Runoff has coloured the water nicely; low light; prime feeding window. A small tide is taking the edge off today.",
+     "best_window": "8pm\u201311pm",
+     "reason": "Harbour & wharf, 8pm\u201311pm. Runoff has coloured the water nicely; low light; prime feeding window. A small tide is taking the edge off today.",
+     "rank_score": 52
+    },
+    {
+     "id": "luderick",
+     "name": "Luderick (blackfish)",
+     "tag": "WEED & LEDGES",
+     "score": 46,
+     "session_mean": 46,
+     "best_session": "afternoon",
+     "calibrated": 47,
+     "label": "Fair",
+     "environment": "rock",
+     "environment_name": "Rock",
+     "best_window": "2pm\u20135pm",
+     "reason": "Rock, 2pm\u20135pm. Onshore breeze stirring the wash; low light; prime feeding window. A small tide is taking the edge off today.",
      "rank_score": 52
     },
     {
@@ -2493,21 +1218,6 @@
      "rank_score": 51
     },
     {
-     "id": "luderick",
-     "name": "Luderick (blackfish)",
-     "tag": "WEED & LEDGES",
-     "score": 46,
-     "session_mean": 46,
-     "best_session": "morning",
-     "calibrated": 47,
-     "label": "Fair",
-     "environment": "rock",
-     "environment_name": "Rock",
-     "best_window": "8am\u201311am",
-     "reason": "Rock, 8am\u201311am. Onshore breeze stirring the wash; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 51
-    },
-    {
      "id": "salmon",
      "name": "Australian salmon",
      "tag": "SURF WORKUPS",
@@ -2521,21 +1231,6 @@
      "best_window": "5am\u20138am",
      "reason": "Beach, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
      "rank_score": 49
-    },
-    {
-     "id": "whiting",
-     "name": "Sand whiting",
-     "tag": "SAND FLATS",
-     "score": 48,
-     "session_mean": 47,
-     "best_session": "dawn",
-     "calibrated": 52,
-     "label": "Fair",
-     "environment": "beach",
-     "environment_name": "Beach",
-     "best_window": "5am\u20138am",
-     "reason": "Beach, 5am\u20138am. Peak season; workable wash. Dead neap tide is holding the whole day back.",
-     "rank_score": 48
     },
     {
      "id": "mulloway",
@@ -2564,7 +1259,7 @@
      "environment": "harbour",
      "environment_name": "Harbour & wharf",
      "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; light winds. Dead neap tide is holding the whole day back.",
+     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; off season. Dead neap tide is holding the whole day back.",
      "rank_score": 47
     },
     {
@@ -2580,6 +1275,21 @@
      "environment_name": "Estuary",
      "best_window": "8am\u201311am",
      "reason": "Estuary, 8am\u201311am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
+     "rank_score": 47
+    },
+    {
+     "id": "whiting",
+     "name": "Sand whiting",
+     "tag": "SAND FLATS",
+     "score": 47,
+     "session_mean": 47,
+     "best_session": "morning",
+     "calibrated": 51,
+     "label": "Fair",
+     "environment": "beach",
+     "environment_name": "Beach",
+     "best_window": "8am\u201311am",
+     "reason": "Beach, 8am\u201311am. Peak season; workable wash. Dead neap tide is holding the whole day back.",
      "rank_score": 47
     },
     {
@@ -2617,7 +1327,7 @@
   {
    "date": "2026-12-05",
    "weekday": "Sat",
-   "headline": "Offshore first today: workable wash. Rock is workable. Overall day 52. Top target: Snapper (53).",
+   "headline": "Offshore first today: light winds. Rock holds too. Overall day 53. Top target: Snapper (54).",
    "summary": {
     "sunrise": "05:37",
     "sunset": "19:54",
@@ -2627,98 +1337,103 @@
      {
       "time": "05:53",
       "type": "high",
-      "height": 0.82
+      "height": 0.84
      },
      {
       "time": "12:25",
       "type": "low",
-      "height": -0.25
+      "height": -0.24
      },
      {
-      "time": "18:05",
+      "time": "18:02",
       "type": "high",
-      "height": 0.48
+      "height": 0.47
+     },
+     {
+      "time": "23:57",
+      "type": "low",
+      "height": -0.33
      }
     ],
-    "tide_range": 1.11,
-    "swell_max": 0.8,
-    "swell_period": 6.1,
-    "wind_max_kn": 9.0,
-    "pressure": 1016.5,
-    "pressure_trend": 4.6,
+    "tide_range": 1.12,
+    "swell_max": 0.9,
+    "swell_period": 6.3,
+    "wind_max_kn": 10.0,
+    "pressure": 1016.7,
+    "pressure_trend": 5.2,
     "rain_24h": 1.6,
     "rain_72h": 1.6,
-    "rain_today": 0.3,
+    "rain_today": 0.0,
     "sst": 21.2
    },
    "tide_curve": [
     {
      "t": "00:00",
-     "h": -0.29
+     "h": -0.28
     },
     {
      "t": "01:00",
-     "h": -0.16
+     "h": -0.15
     },
     {
      "t": "02:00",
-     "h": 0.07
+     "h": 0.08
     },
     {
      "t": "03:00",
-     "h": 0.33
+     "h": 0.35
     },
     {
      "t": "04:00",
-     "h": 0.59
+     "h": 0.61
     },
     {
      "t": "05:00",
-     "h": 0.77
+     "h": 0.79
     },
     {
      "t": "06:00",
-     "h": 0.82
+     "h": 0.84
     },
     {
      "t": "07:00",
-     "h": 0.74
+     "h": 0.76
     },
     {
      "t": "08:00",
-     "h": 0.56
+     "h": 0.58
     },
     {
      "t": "09:00",
-     "h": 0.32
+     "h": 0.33
     },
     {
      "t": "10:00",
-     "h": 0.07
+     "h": 0.08
     },
     {
      "t": "11:00",
-     "h": -0.13
-    },
-    {
-     "t": "12:00",
-     "h": -0.24
-    },
-    {
-     "t": "13:00",
-     "h": -0.23
-    },
-    {
-     "t": "14:00",
      "h": -0.12
     },
     {
+     "t": "12:00",
+     "h": -0.23
+    },
+    {
+     "t": "13:00",
+     "h": -0.22
+    },
+    {
+     "t": "14:00",
+     "h": -0.11
+    },
+    {
      "t": "15:00",
-     "h": 0.05
+     "h": 0.06
     },
     {
      "t": "16:00",
-     "h": 0.25
+     "h": 0.26
     },
     {
      "t": "17:00",
@@ -2726,27 +1441,27 @@
     },
     {
      "t": "18:00",
-     "h": 0.48
+     "h": 0.47
     },
     {
      "t": "19:00",
-     "h": 0.43
+     "h": 0.42
     },
     {
      "t": "20:00",
-     "h": 0.29
+     "h": 0.28
     },
     {
      "t": "21:00",
-     "h": 0.1
+     "h": 0.08
     },
     {
      "t": "22:00",
-     "h": -0.1
+     "h": -0.12
     },
     {
      "t": "23:00",
-     "h": -0.26
+     "h": -0.28
     }
    ],
    "environments": [
@@ -2755,14 +1470,14 @@
      "name": "Rock",
      "tagline": "Ledges and headland washes",
      "tag": "LEDGES & WASHES",
-     "score": 57,
-     "session_mean": 54,
+     "score": 59,
+     "session_mean": 53,
      "best_session": "dawn",
-     "calibrated": 57,
-     "rank_score": 59,
+     "calibrated": 59,
+     "rank_score": 61,
      "raw_median": 62.0,
      "reason": "Workable wash; low light; prime feeding window. A small tide is taking the edge off today.",
-     "label": "Fair",
+     "label": "Good",
      "best_window": "5am\u20138am",
      "safety_flag": false,
      "safety_message": null,
@@ -2770,8 +1485,8 @@
       {
        "metric": "swell_m",
        "label": "Swell height",
-       "value": "0.7 m swell",
-       "subscore": 77,
+       "value": "0.8 m swell",
+       "subscore": 82,
        "weight_pct": 30,
        "evidence": "strong",
        "note": "workable wash"
@@ -2798,7 +1513,7 @@
        "metric": "pressure",
        "label": "Barometric pressure",
        "value": "1016 hPa",
-       "subscore": 74,
+       "subscore": 75,
        "weight_pct": 6,
        "evidence": "moderate",
        "note": "settled high pressure"
@@ -2806,8 +1521,8 @@
       {
        "metric": "swell_period_s",
        "label": "Swell period",
-       "value": "5 s period",
-       "subscore": 61,
+       "value": "4 s period",
+       "subscore": 60,
        "weight_pct": 8,
        "evidence": "strong",
        "note": ""
@@ -2821,60 +1536,60 @@
      "tag": "GUTTERS & BANKS",
      "score": 49,
      "session_mean": 46,
-     "best_session": "evening",
+     "best_session": "dawn",
      "calibrated": 51,
      "rank_score": 50,
      "raw_median": 57.0,
-     "reason": "Onshore breeze stirring the wash; low light; prime feeding window. A small tide is taking the edge off today.",
+     "reason": "Low light; prime feeding window; onshore breeze stirring the wash. A small tide is taking the edge off today.",
      "label": "Fair",
-     "best_window": "8pm\u201311pm",
+     "best_window": "5am\u20138am",
      "safety_flag": false,
      "safety_message": null,
      "drivers": [
       {
-       "metric": "wind_onshore_kn",
-       "label": "Onshore wind",
-       "value": "+6 kn onshore",
-       "subscore": 72,
-       "weight_pct": 15,
-       "evidence": "moderate",
-       "note": "onshore breeze stirring the wash"
-      },
-      {
        "metric": "light_phase",
        "label": "Light",
-       "value": "night",
-       "subscore": 69,
+       "value": "dawn",
+       "subscore": 71,
        "weight_pct": 16,
        "evidence": "strong",
        "note": "low light; prime feeding window"
       },
       {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "0.6 m swell",
-       "subscore": 44,
-       "weight_pct": 24,
-       "evidence": "strong",
-       "note": "swell out of range"
-      },
-      {
-       "metric": "swell_period_s",
-       "label": "Swell period",
-       "value": "7 s period",
-       "subscore": 61,
-       "weight_pct": 8,
-       "evidence": "strong",
-       "note": ""
+       "metric": "wind_onshore_kn",
+       "label": "Onshore wind",
+       "value": "+1 kn onshore",
+       "subscore": 62,
+       "weight_pct": 15,
+       "evidence": "moderate",
+       "note": "onshore breeze stirring the wash"
       },
       {
        "metric": "pressure",
        "label": "Barometric pressure",
-       "value": "1019 hPa",
-       "subscore": 69,
+       "value": "1016 hPa",
+       "subscore": 70,
        "weight_pct": 5,
        "evidence": "moderate",
        "note": "settled high pressure"
+      },
+      {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "0.8 m swell",
+       "subscore": 54,
+       "weight_pct": 24,
+       "evidence": "strong",
+       "note": ""
+      },
+      {
+       "metric": "rain_today",
+       "label": "Rain forecast today",
+       "value": "0 mm forecast",
+       "subscore": 68,
+       "weight_pct": 5,
+       "evidence": "moderate",
+       "note": "dry session likely"
       }
      ]
     },
@@ -2884,7 +1599,7 @@
      "tagline": "Rivers, bays and the brackish reaches",
      "tag": "RIVERS & REACHES",
      "score": 49,
-     "session_mean": 46,
+     "session_mean": 47,
      "best_session": "evening",
      "calibrated": 53,
      "rank_score": 50,
@@ -2898,7 +1613,7 @@
       {
        "metric": "wind_kn",
        "label": "Wind speed",
-       "value": "6 kn",
+       "value": "5 kn",
        "subscore": 74,
        "weight_pct": 12,
        "evidence": "strong",
@@ -2917,7 +1632,7 @@
        "metric": "pressure",
        "label": "Barometric pressure",
        "value": "1019 hPa",
-       "subscore": 75,
+       "subscore": 74,
        "weight_pct": 7,
        "evidence": "moderate",
        "note": "settled high pressure"
@@ -2947,22 +1662,31 @@
      "name": "Harbour & wharf",
      "tagline": "Structure, pylons and deep protected water",
      "tag": "PYLONS & EDGES",
-     "score": 52,
-     "session_mean": 50,
-     "best_session": "evening",
-     "calibrated": 54,
-     "rank_score": 53,
+     "score": 53,
+     "session_mean": 51,
+     "best_session": "dawn",
+     "calibrated": 55,
+     "rank_score": 54,
      "raw_median": 61.0,
-     "reason": "Light winds; water temp in the zone. Dead neap tide is holding the whole day back.",
+     "reason": "Low light; prime feeding window; light winds. Dead neap tide is holding the whole day back.",
      "label": "Fair",
-     "best_window": "8pm\u201311pm",
+     "best_window": "5am\u20138am",
      "safety_flag": false,
      "safety_message": null,
      "drivers": [
       {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 74,
+       "weight_pct": 16,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
        "metric": "wind_kn",
        "label": "Wind speed",
-       "value": "6 kn",
+       "value": "5 kn",
        "subscore": 75,
        "weight_pct": 13,
        "evidence": "strong",
@@ -2971,38 +1695,29 @@
       {
        "metric": "sst_c",
        "label": "Water temp",
-       "value": "21.5 \u00b0C water",
-       "subscore": 79,
+       "value": "20.7 \u00b0C water",
+       "subscore": 77,
        "weight_pct": 11,
        "evidence": "strong",
        "note": "water temp in the zone"
       },
       {
-       "metric": "light_phase",
-       "label": "Light",
-       "value": "night",
-       "subscore": 61,
-       "weight_pct": 16,
-       "evidence": "strong",
-       "note": ""
+       "metric": "rain_72h",
+       "label": "Rain (72h)",
+       "value": "2 mm/72h",
+       "subscore": 65,
+       "weight_pct": 8,
+       "evidence": "moderate",
+       "note": "runoff has coloured the water nicely"
       },
       {
        "metric": "pressure",
        "label": "Barometric pressure",
-       "value": "1019 hPa",
-       "subscore": 73,
+       "value": "1016 hPa",
+       "subscore": 69,
        "weight_pct": 6,
        "evidence": "moderate",
        "note": "settled high pressure"
-      },
-      {
-       "metric": "tide_speed",
-       "label": "Tide flow",
-       "value": "flow 75% of peak",
-       "subscore": 75,
-       "weight_pct": 5,
-       "evidence": "strong",
-       "note": "water moving hard"
       }
      ]
     },
@@ -3011,41 +1726,41 @@
      "name": "Boat & offshore",
      "tagline": "Outside the Heads; reefs, FADs and open water",
      "tag": "REEFS & OPEN WATER",
-     "score": 71,
-     "session_mean": 70,
+     "score": 72,
+     "session_mean": 71,
      "best_session": "dawn",
-     "calibrated": 59,
-     "rank_score": 75,
+     "calibrated": 62,
+     "rank_score": 77,
      "raw_median": 71.0,
-     "reason": "Workable wash; light winds.",
+     "reason": "Light winds; workable wash.",
      "label": "Good",
      "best_window": "5am\u20138am",
      "safety_flag": false,
      "safety_message": null,
      "drivers": [
       {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "0.7 m swell",
-       "subscore": 80,
-       "weight_pct": 29,
-       "evidence": "strong",
-       "note": "workable wash"
-      },
-      {
        "metric": "wind_kn",
        "label": "Wind speed",
-       "value": "8 kn",
-       "subscore": 79,
+       "value": "5 kn",
+       "subscore": 87,
        "weight_pct": 23,
        "evidence": "strong",
        "note": "light winds"
       },
       {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "0.8 m swell",
+       "subscore": 79,
+       "weight_pct": 29,
+       "evidence": "strong",
+       "note": "workable wash"
+      },
+      {
        "metric": "sst_c",
        "label": "Water temp",
        "value": "20.7 \u00b0C water",
-       "subscore": 76,
+       "subscore": 77,
        "weight_pct": 12,
        "evidence": "strong",
        "note": "water temp in the zone"
@@ -3062,7 +1777,7 @@
       {
        "metric": "swell_period_s",
        "label": "Swell period",
-       "value": "5 s period",
+       "value": "4 s period",
        "subscore": 33,
        "weight_pct": 8,
        "evidence": "strong",
@@ -3076,16 +1791,16 @@
      "id": "snapper",
      "name": "Snapper",
      "tag": "REEF STRUCTURE",
-     "score": 53,
-     "session_mean": 52,
+     "score": 54,
+     "session_mean": 53,
      "best_session": "dawn",
-     "calibrated": 56,
+     "calibrated": 57,
      "label": "Fair",
      "environment": "boat",
      "environment_name": "Boat & offshore",
      "best_window": "5am\u20138am",
      "reason": "Boat & offshore, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 65
+     "rank_score": 66
     },
     {
      "id": "kingfish",
@@ -3100,21 +1815,36 @@
      "environment_name": "Boat & offshore",
      "best_window": "5am\u20138am",
      "reason": "Boat & offshore, 5am\u20138am. Water temp in the zone; peak season. A small tide is taking the edge off today.",
-     "rank_score": 64
+     "rank_score": 65
     },
     {
      "id": "squid",
      "name": "Southern calamari",
      "tag": "HARBOUR WEED BEDS",
-     "score": 57,
-     "session_mean": 55,
+     "score": 58,
+     "session_mean": 56,
      "best_session": "evening",
-     "calibrated": 57,
-     "label": "Fair",
+     "calibrated": 58,
+     "label": "Good",
      "environment": "harbour",
      "environment_name": "Harbour & wharf",
      "best_window": "8pm\u201311pm",
      "reason": "Harbour & wharf, 8pm\u201311pm. Runoff has coloured the water nicely; low light; prime feeding window. A small tide is taking the edge off today.",
+     "rank_score": 57
+    },
+    {
+     "id": "luderick",
+     "name": "Luderick (blackfish)",
+     "tag": "WEED & LEDGES",
+     "score": 51,
+     "session_mean": 50,
+     "best_session": "morning",
+     "calibrated": 52,
+     "label": "Fair",
+     "environment": "rock",
+     "environment_name": "Rock",
+     "best_window": "8am\u201311am",
+     "reason": "Rock, 8am\u201311am. Onshore breeze stirring the wash; low light; prime feeding window. A small tide is taking the edge off today.",
      "rank_score": 56
     },
     {
@@ -3133,43 +1863,43 @@
      "rank_score": 55
     },
     {
-     "id": "luderick",
-     "name": "Luderick (blackfish)",
-     "tag": "WEED & LEDGES",
-     "score": 50,
-     "session_mean": 49,
-     "best_session": "morning",
-     "calibrated": 51,
-     "label": "Fair",
-     "environment": "rock",
-     "environment_name": "Rock",
-     "best_window": "8am\u201311am",
-     "reason": "Rock, 8am\u201311am. Onshore breeze stirring the wash; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 55
-    },
-    {
      "id": "salmon",
      "name": "Australian salmon",
      "tag": "SURF WORKUPS",
-     "score": 55,
+     "score": 56,
      "session_mean": 54,
      "best_session": "dawn",
-     "calibrated": 58,
+     "calibrated": 59,
      "label": "Good",
      "environment": "beach",
      "environment_name": "Beach",
      "best_window": "5am\u20138am",
      "reason": "Beach, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 53
+     "rank_score": 54
+    },
+    {
+     "id": "bream",
+     "name": "Bream",
+     "tag": "HARBOUR STRUCTURE",
+     "score": 52,
+     "session_mean": 50,
+     "best_session": "evening",
+     "calibrated": 57,
+     "label": "Fair",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "8pm\u201311pm",
+     "reason": "Estuary, 8pm\u201311pm. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
+     "rank_score": 52
     },
     {
      "id": "flathead",
      "name": "Dusky flathead",
      "tag": "SAND AMBUSH",
-     "score": 52,
-     "session_mean": 51,
+     "score": 53,
+     "session_mean": 52,
      "best_session": "morning",
-     "calibrated": 55,
+     "calibrated": 56,
      "label": "Fair",
      "environment": "estuary",
      "environment_name": "Estuary",
@@ -3196,10 +1926,10 @@
      "id": "mulloway",
      "name": "Mulloway (jewfish)",
      "tag": "ESTUARY HOLES",
-     "score": 50,
-     "session_mean": 47,
+     "score": 51,
+     "session_mean": 48,
      "best_session": "evening",
-     "calibrated": 50,
+     "calibrated": 51,
      "label": "Fair",
      "environment": "estuary",
      "environment_name": "Estuary",
@@ -3208,56 +1938,41 @@
      "rank_score": 51
     },
     {
-     "id": "bream",
-     "name": "Bream",
-     "tag": "HARBOUR STRUCTURE",
-     "score": 51,
-     "session_mean": 49,
-     "best_session": "evening",
-     "calibrated": 56,
-     "label": "Fair",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "8pm\u201311pm",
-     "reason": "Estuary, 8pm\u201311pm. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
-     "rank_score": 51
-    },
-    {
      "id": "trevally",
      "name": "Silver trevally",
      "tag": "WHARF PYLONS",
-     "score": 46,
+     "score": 47,
      "session_mean": 45,
      "best_session": "dawn",
-     "calibrated": 51,
+     "calibrated": 52,
      "label": "Fair",
      "environment": "harbour",
      "environment_name": "Harbour & wharf",
      "best_window": "5am\u20138am",
      "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; settled high pressure. Dead neap tide is holding the whole day back.",
-     "rank_score": 50
+     "rank_score": 51
     },
     {
      "id": "tailor",
      "name": "Tailor",
      "tag": "BEACH GUTTERS",
-     "score": 45,
+     "score": 46,
      "session_mean": 43,
      "best_session": "dawn",
-     "calibrated": 48,
+     "calibrated": 49,
      "label": "Fair",
-     "environment": "beach",
-     "environment_name": "Beach",
+     "environment": "rock",
+     "environment_name": "Rock",
      "best_window": "5am\u20138am",
-     "reason": "Beach, 5am\u20138am. Low light; prime feeding window; off season. A small tide is taking the edge off today.",
-     "rank_score": 48
+     "reason": "Rock, 5am\u20138am. Low light; prime feeding window; off season. A small tide is taking the edge off today.",
+     "rank_score": 49
     }
    ]
   },
   {
    "date": "2026-12-06",
    "weekday": "Sun",
-   "headline": "The offshore is firing today: light winds. Rock holds too. Overall day 59. Top target: Snapper (59).",
+   "headline": "The offshore is firing today: light winds. Rock holds too. Overall day 58. Top target: Snapper (58).",
    "summary": {
     "sunrise": "05:37",
     "sunset": "19:55",
@@ -3265,113 +1980,108 @@
     "moon_illum": 0.13,
     "tide_events": [
      {
-      "time": "00:00",
-      "type": "low",
-      "height": -0.32
-     },
-     {
-      "time": "06:38",
+      "time": "06:34",
       "type": "high",
-      "height": 0.87
+      "height": 0.85
      },
      {
-      "time": "13:13",
+      "time": "13:11",
       "type": "low",
-      "height": -0.29
+      "height": -0.31
      },
      {
-      "time": "18:54",
+      "time": "18:57",
       "type": "high",
       "height": 0.46
      }
     ],
-    "tide_range": 1.18,
-    "swell_max": 0.6,
-    "swell_period": 9.8,
-    "wind_max_kn": 11.0,
-    "pressure": 1015.4,
-    "pressure_trend": 2.6,
-    "rain_24h": 0.3,
-    "rain_72h": 1.9,
+    "tide_range": 1.17,
+    "swell_max": 0.7,
+    "swell_period": 9.4,
+    "wind_max_kn": 12.0,
+    "pressure": 1015.8,
+    "pressure_trend": 2.7,
+    "rain_24h": 0.0,
+    "rain_72h": 1.6,
     "rain_today": 0.0,
-    "sst": 21.8
+    "sst": 21.5
    },
    "tide_curve": [
     {
      "t": "00:00",
-     "h": -0.32
+     "h": -0.33
     },
     {
      "t": "01:00",
-     "h": -0.26
+     "h": -0.27
     },
     {
      "t": "02:00",
-     "h": -0.08
+     "h": -0.09
     },
     {
      "t": "03:00",
-     "h": 0.17
+     "h": 0.16
     },
     {
      "t": "04:00",
-     "h": 0.45
+     "h": 0.44
     },
     {
      "t": "05:00",
-     "h": 0.7
+     "h": 0.68
     },
     {
      "t": "06:00",
-     "h": 0.84
+     "h": 0.83
     },
     {
      "t": "07:00",
-     "h": 0.86
+     "h": 0.84
     },
     {
      "t": "08:00",
-     "h": 0.74
+     "h": 0.72
     },
     {
      "t": "09:00",
-     "h": 0.53
+     "h": 0.5
     },
     {
      "t": "10:00",
-     "h": 0.26
+     "h": 0.24
     },
     {
      "t": "11:00",
-     "h": -0.01
+     "h": -0.03
     },
     {
      "t": "12:00",
-     "h": -0.21
+     "h": -0.22
     },
     {
      "t": "13:00",
-     "h": -0.29
+     "h": -0.31
     },
     {
      "t": "14:00",
-     "h": -0.26
+     "h": -0.27
     },
     {
      "t": "15:00",
-     "h": -0.13
+     "h": -0.14
     },
     {
      "t": "16:00",
-     "h": 0.07
+     "h": 0.06
     },
     {
      "t": "17:00",
-     "h": 0.27
+     "h": 0.26
     },
     {
      "t": "18:00",
-     "h": 0.42
+     "h": 0.41
     },
     {
      "t": "19:00",
@@ -3383,15 +2093,15 @@
     },
     {
      "t": "21:00",
-     "h": 0.25
+     "h": 0.26
     },
     {
      "t": "22:00",
-     "h": 0.06
+     "h": 0.07
     },
     {
      "t": "23:00",
-     "h": -0.13
+     "h": -0.12
     }
    ],
    "environments": [
@@ -3401,7 +2111,7 @@
      "tagline": "Ledges and headland washes",
      "tag": "LEDGES & WASHES",
      "score": 60,
-     "session_mean": 55,
+     "session_mean": 57,
      "best_session": "dawn",
      "calibrated": 60,
      "rank_score": 62,
@@ -3434,7 +2144,7 @@
        "metric": "wind_onshore_kn",
        "label": "Onshore wind",
        "value": "+2 kn onshore",
-       "subscore": 71,
+       "subscore": 73,
        "weight_pct": 10,
        "evidence": "moderate",
        "note": "onshore breeze stirring the wash"
@@ -3442,18 +2152,18 @@
       {
        "metric": "pressure",
        "label": "Barometric pressure",
-       "value": "1018 hPa",
+       "value": "1019 hPa",
        "subscore": 74,
        "weight_pct": 6,
        "evidence": "moderate",
        "note": "settled high pressure"
       },
       {
-       "metric": "tide_range",
-       "label": "Tidal range",
-       "value": "1.2 m range",
-       "subscore": 55,
-       "weight_pct": 17,
+       "metric": "swell_period_s",
+       "label": "Swell period",
+       "value": "9 s period",
+       "subscore": 60,
+       "weight_pct": 8,
        "evidence": "strong",
        "note": ""
       }
@@ -3465,22 +2175,22 @@
      "tagline": "Gutters, banks and the surf zone",
      "tag": "GUTTERS & BANKS",
      "score": 52,
-     "session_mean": 49,
-     "best_session": "dawn",
+     "session_mean": 50,
+     "best_session": "evening",
      "calibrated": 54,
      "rank_score": 53,
      "raw_median": 57.0,
      "reason": "Low light; prime feeding window; onshore breeze stirring the wash. A small tide is taking the edge off today.",
      "label": "Fair",
-     "best_window": "5am\u20138am",
+     "best_window": "8pm\u201311pm",
      "safety_flag": false,
      "safety_message": null,
      "drivers": [
       {
        "metric": "light_phase",
        "label": "Light",
-       "value": "dawn",
-       "subscore": 71,
+       "value": "night",
+       "subscore": 69,
        "weight_pct": 16,
        "evidence": "strong",
        "note": "low light; prime feeding window"
@@ -3488,38 +2198,38 @@
       {
        "metric": "wind_onshore_kn",
        "label": "Onshore wind",
-       "value": "+2 kn onshore",
-       "subscore": 65,
+       "value": "+4 kn onshore",
+       "subscore": 69,
        "weight_pct": 15,
        "evidence": "moderate",
        "note": "onshore breeze stirring the wash"
       },
       {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "0.6 m swell",
-       "subscore": 44,
-       "weight_pct": 24,
-       "evidence": "strong",
-       "note": "swell out of range"
-      },
-      {
        "metric": "swell_period_s",
        "label": "Swell period",
        "value": "10 s period",
-       "subscore": 62,
+       "subscore": 61,
        "weight_pct": 8,
        "evidence": "strong",
-       "note": "manageable period"
+       "note": ""
       },
       {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1018 hPa",
-       "subscore": 69,
+       "metric": "rain_today",
+       "label": "Rain forecast today",
+       "value": "0 mm forecast",
+       "subscore": 68,
        "weight_pct": 5,
        "evidence": "moderate",
-       "note": "settled high pressure"
+       "note": "dry session likely"
+      },
+      {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "0.7 m swell",
+       "subscore": 47,
+       "weight_pct": 24,
+       "evidence": "strong",
+       "note": ""
       }
      ]
     },
@@ -3529,7 +2239,7 @@
      "tagline": "Rivers, bays and the brackish reaches",
      "tag": "RIVERS & REACHES",
      "score": 53,
-     "session_mean": 50,
+     "session_mean": 49,
      "best_session": "dawn",
      "calibrated": 57,
      "rank_score": 54,
@@ -3544,7 +2254,7 @@
        "metric": "wind_kn",
        "label": "Wind speed",
        "value": "3 kn",
-       "subscore": 77,
+       "subscore": 78,
        "weight_pct": 12,
        "evidence": "strong",
        "note": "light winds"
@@ -3561,8 +2271,8 @@
       {
        "metric": "pressure",
        "label": "Barometric pressure",
-       "value": "1018 hPa",
-       "subscore": 76,
+       "value": "1019 hPa",
+       "subscore": 75,
        "weight_pct": 7,
        "evidence": "moderate",
        "note": "settled high pressure"
@@ -3592,11 +2302,11 @@
      "name": "Harbour & wharf",
      "tagline": "Structure, pylons and deep protected water",
      "tag": "PYLONS & EDGES",
-     "score": 59,
-     "session_mean": 55,
+     "score": 58,
+     "session_mean": 54,
      "best_session": "dawn",
-     "calibrated": 61,
-     "rank_score": 61,
+     "calibrated": 60,
+     "rank_score": 60,
      "raw_median": 61.0,
      "reason": "Low light; prime feeding window; light winds. Dead neap tide is holding the whole day back.",
      "label": "Good",
@@ -3617,7 +2327,7 @@
        "metric": "wind_kn",
        "label": "Wind speed",
        "value": "3 kn",
-       "subscore": 79,
+       "subscore": 80,
        "weight_pct": 13,
        "evidence": "strong",
        "note": "light winds"
@@ -3626,10 +2336,19 @@
        "metric": "sst_c",
        "label": "Water temp",
        "value": "21.3 \u00b0C water",
-       "subscore": 79,
+       "subscore": 78,
        "weight_pct": 11,
        "evidence": "strong",
        "note": "water temp in the zone"
+      },
+      {
+       "metric": "pressure",
+       "label": "Barometric pressure",
+       "value": "1019 hPa",
+       "subscore": 74,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "settled high pressure"
       },
       {
        "metric": "tide_range",
@@ -3639,15 +2358,6 @@
        "weight_pct": 23,
        "evidence": "strong",
        "note": ""
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1018 hPa",
-       "subscore": 74,
-       "weight_pct": 6,
-       "evidence": "moderate",
-       "note": "settled high pressure"
       }
      ]
     },
@@ -3657,7 +2367,7 @@
      "tagline": "Outside the Heads; reefs, FADs and open water",
      "tag": "REEFS & OPEN WATER",
      "score": 78,
-     "session_mean": 74,
+     "session_mean": 73,
      "best_session": "dawn",
      "calibrated": 96,
      "rank_score": 92,
@@ -3672,7 +2382,7 @@
        "metric": "wind_kn",
        "label": "Wind speed",
        "value": "3 kn",
-       "subscore": 91,
+       "subscore": 92,
        "weight_pct": 23,
        "evidence": "strong",
        "note": "light winds"
@@ -3707,8 +2417,8 @@
       {
        "metric": "pressure",
        "label": "Barometric pressure",
-       "value": "1018 hPa",
-       "subscore": 76,
+       "value": "1019 hPa",
+       "subscore": 75,
        "weight_pct": 6,
        "evidence": "moderate",
        "note": "settled high pressure"
@@ -3721,10 +2431,10 @@
      "id": "snapper",
      "name": "Snapper",
      "tag": "REEF STRUCTURE",
-     "score": 59,
-     "session_mean": 56,
+     "score": 58,
+     "session_mean": 55,
      "best_session": "dawn",
-     "calibrated": 63,
+     "calibrated": 62,
      "label": "Good",
      "environment": "boat",
      "environment_name": "Boat & offshore",
@@ -3737,7 +2447,7 @@
      "name": "Yellowtail kingfish",
      "tag": "HARBOUR REEFS",
      "score": 65,
-     "session_mean": 63,
+     "session_mean": 62,
      "best_session": "dawn",
      "calibrated": 65,
      "label": "Good",
@@ -3752,7 +2462,7 @@
      "name": "Southern calamari",
      "tag": "HARBOUR WEED BEDS",
      "score": 62,
-     "session_mean": 59,
+     "session_mean": 58,
      "best_session": "dawn",
      "calibrated": 63,
      "label": "Good",
@@ -3775,7 +2485,7 @@
      "environment_name": "Harbour & wharf",
      "best_window": "5am\u20138am",
      "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; runoff has coloured the water nicely. A small tide is taking the edge off today.",
-     "rank_score": 61
+     "rank_score": 60
     },
     {
      "id": "luderick",
@@ -3793,28 +2503,13 @@
      "rank_score": 58
     },
     {
-     "id": "trevally",
-     "name": "Silver trevally",
-     "tag": "WHARF PYLONS",
-     "score": 51,
-     "session_mean": 48,
-     "best_session": "dawn",
-     "calibrated": 56,
-     "label": "Fair",
-     "environment": "harbour",
-     "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; settled high pressure. Dead neap tide is holding the whole day back.",
-     "rank_score": 57
-    },
-    {
      "id": "salmon",
      "name": "Australian salmon",
      "tag": "SURF WORKUPS",
-     "score": 60,
+     "score": 59,
      "session_mean": 57,
      "best_session": "dawn",
-     "calibrated": 64,
+     "calibrated": 63,
      "label": "Good",
      "environment": "beach",
      "environment_name": "Beach",
@@ -3827,29 +2522,44 @@
      "name": "Bream",
      "tag": "HARBOUR STRUCTURE",
      "score": 56,
-     "session_mean": 54,
+     "session_mean": 53,
      "best_session": "dawn",
      "calibrated": 61,
      "label": "Good",
      "environment": "harbour",
      "environment_name": "Harbour & wharf",
      "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Peak season; settled high pressure. Dead neap tide is holding the whole day back.",
+     "reason": "Harbour & wharf, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
+     "rank_score": 56
+    },
+    {
+     "id": "trevally",
+     "name": "Silver trevally",
+     "tag": "WHARF PYLONS",
+     "score": 51,
+     "session_mean": 48,
+     "best_session": "dawn",
+     "calibrated": 56,
+     "label": "Fair",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; settled high pressure. Dead neap tide is holding the whole day back.",
      "rank_score": 56
     },
     {
      "id": "flathead",
      "name": "Dusky flathead",
      "tag": "SAND AMBUSH",
-     "score": 57,
-     "session_mean": 56,
-     "best_session": "morning",
-     "calibrated": 60,
+     "score": 56,
+     "session_mean": 55,
+     "best_session": "dawn",
+     "calibrated": 59,
      "label": "Good",
      "environment": "estuary",
      "environment_name": "Estuary",
-     "best_window": "8am\u201311am",
-     "reason": "Estuary, 8am\u201311am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
+     "best_window": "5am\u20138am",
+     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
      "rank_score": 56
     },
     {
@@ -3902,7 +2612,7 @@
   {
    "date": "2026-12-07",
    "weekday": "Mon",
-   "headline": "Rock first today: workable wash. Beach holds too. Overall day 65. Top target: Yellowtail kingfish (71).",
+   "headline": "Offshore first today: light winds. Rock holds too. Overall day 65. Top target: Yellowtail kingfish (72).",
    "summary": {
     "sunrise": "05:37",
     "sunset": "19:56",
@@ -3910,133 +2620,133 @@
     "moon_illum": 0.06,
     "tide_events": [
      {
-      "time": "00:40",
+      "time": "00:35",
       "type": "low",
-      "height": -0.29
+      "height": -0.25
      },
      {
-      "time": "07:12",
+      "time": "07:08",
       "type": "high",
-      "height": 0.87
+      "height": 0.92
      },
      {
       "time": "13:57",
       "type": "low",
-      "height": -0.41
+      "height": -0.38
      },
      {
-      "time": "19:42",
+      "time": "19:46",
       "type": "high",
-      "height": 0.37
+      "height": 0.39
      }
     ],
-    "tide_range": 1.28,
-    "swell_max": 1.4,
-    "swell_period": 6.6,
-    "wind_max_kn": 15.0,
-    "pressure": 1017.8,
-    "pressure_trend": -4.3,
+    "tide_range": 1.3,
+    "swell_max": 2.1,
+    "swell_period": 8.4,
+    "wind_max_kn": 20.0,
+    "pressure": 1016.3,
+    "pressure_trend": -10.6,
     "rain_24h": 0.0,
-    "rain_72h": 1.9,
-    "rain_today": 2.4,
-    "sst": 21.6
+    "rain_72h": 1.6,
+    "rain_today": 0.9,
+    "sst": 21.2
    },
    "tide_curve": [
     {
      "t": "00:00",
-     "h": -0.26
+     "h": -0.23
     },
     {
      "t": "01:00",
-     "h": -0.28
+     "h": -0.24
     },
     {
      "t": "02:00",
-     "h": -0.18
+     "h": -0.13
     },
     {
      "t": "03:00",
-     "h": 0.02
+     "h": 0.08
     },
     {
      "t": "04:00",
-     "h": 0.29
+     "h": 0.36
     },
     {
      "t": "05:00",
-     "h": 0.56
+     "h": 0.63
     },
     {
      "t": "06:00",
-     "h": 0.77
-    },
-    {
-     "t": "07:00",
-     "h": 0.87
-    },
-    {
-     "t": "08:00",
      "h": 0.83
     },
     {
+     "t": "07:00",
+     "h": 0.92
+    },
+    {
+     "t": "08:00",
+     "h": 0.87
+    },
+    {
      "t": "09:00",
-     "h": 0.66
+     "h": 0.7
     },
     {
      "t": "10:00",
-     "h": 0.4
+     "h": 0.43
     },
     {
      "t": "11:00",
-     "h": 0.1
+     "h": 0.12
     },
     {
      "t": "12:00",
-     "h": -0.17
+     "h": -0.14
     },
     {
      "t": "13:00",
-     "h": -0.35
+     "h": -0.33
     },
     {
      "t": "14:00",
-     "h": -0.41
+     "h": -0.38
     },
     {
      "t": "15:00",
-     "h": -0.34
+     "h": -0.32
     },
     {
      "t": "16:00",
-     "h": -0.18
+     "h": -0.16
     },
     {
      "t": "17:00",
-     "h": 0.02
+     "h": 0.04
     },
     {
      "t": "18:00",
-     "h": 0.22
+     "h": 0.24
     },
     {
      "t": "19:00",
-     "h": 0.35
+     "h": 0.36
     },
     {
      "t": "20:00",
-     "h": 0.37
+     "h": 0.39
     },
     {
      "t": "21:00",
-     "h": 0.29
+     "h": 0.31
     },
     {
      "t": "22:00",
-     "h": 0.13
+     "h": 0.15
     },
     {
      "t": "23:00",
-     "h": -0.06
+     "h": -0.04
     }
    ],
    "environments": [
@@ -4045,13 +2755,1303 @@
      "name": "Rock",
      "tagline": "Ledges and headland washes",
      "tag": "LEDGES & WASHES",
-     "score": 68,
-     "session_mean": 66,
+     "score": 66,
+     "session_mean": 59,
+     "best_session": "dawn",
+     "calibrated": 66,
+     "rank_score": 68,
+     "raw_median": 62.0,
+     "reason": "Workable wash; low light; prime feeding window.",
+     "label": "Good",
+     "best_window": "5am\u20138am",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "0.6 m swell",
+       "subscore": 74,
+       "weight_pct": 30,
+       "evidence": "strong",
+       "note": "workable wash"
+      },
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 74,
+       "weight_pct": 14,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "wind_onshore_kn",
+       "label": "Onshore wind",
+       "value": "-2 kn onshore",
+       "subscore": 76,
+       "weight_pct": 10,
+       "evidence": "moderate",
+       "note": "onshore breeze stirring the wash"
+      },
+      {
+       "metric": "tide_range",
+       "label": "Tidal range",
+       "value": "1.3 m range",
+       "subscore": 60,
+       "weight_pct": 17,
+       "evidence": "strong",
+       "note": ""
+      },
+      {
+       "metric": "swell_period_s",
+       "label": "Swell period",
+       "value": "7 s period",
+       "subscore": 69,
+       "weight_pct": 8,
+       "evidence": "strong",
+       "note": "manageable period"
+      }
+     ]
+    },
+    {
+     "id": "beach",
+     "name": "Beach",
+     "tagline": "Gutters, banks and the surf zone",
+     "tag": "GUTTERS & BANKS",
+     "score": 63,
+     "session_mean": 55,
+     "best_session": "evening",
+     "calibrated": 66,
+     "rank_score": 65,
+     "raw_median": 57.0,
+     "reason": "Workable wash; low light; prime feeding window.",
+     "label": "Good",
+     "best_window": "8pm\u201311pm",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "2.0 m swell",
+       "subscore": 70,
+       "weight_pct": 24,
+       "evidence": "strong",
+       "note": "workable wash"
+      },
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "night",
+       "subscore": 69,
+       "weight_pct": 16,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "wind_onshore_kn",
+       "label": "Onshore wind",
+       "value": "+4 kn onshore",
+       "subscore": 69,
+       "weight_pct": 15,
+       "evidence": "moderate",
+       "note": "onshore breeze stirring the wash"
+      },
+      {
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "-10.6 hPa/24h",
+       "subscore": 27,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
+      },
+      {
+       "metric": "swell_period_s",
+       "label": "Swell period",
+       "value": "9 s period",
+       "subscore": 66,
+       "weight_pct": 8,
+       "evidence": "strong",
+       "note": "manageable period"
+      }
+     ]
+    },
+    {
+     "id": "estuary",
+     "name": "Estuary",
+     "tagline": "Rivers, bays and the brackish reaches",
+     "tag": "RIVERS & REACHES",
+     "score": 58,
+     "session_mean": 54,
+     "best_session": "dawn",
+     "calibrated": 62,
+     "rank_score": 60,
+     "raw_median": 58.0,
+     "reason": "Light winds; low light; prime feeding window.",
+     "label": "Good",
+     "best_window": "5am\u20138am",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "3 kn",
+       "subscore": 77,
+       "weight_pct": 12,
+       "evidence": "strong",
+       "note": "light winds"
+      },
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 70,
+       "weight_pct": 14,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "tide_range",
+       "label": "Tidal range",
+       "value": "1.3 m range",
+       "subscore": 63,
+       "weight_pct": 18,
+       "evidence": "strong",
+       "note": "big spring tides moving plenty of water"
+      },
+      {
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "-10.6 hPa/24h",
+       "subscore": 27,
+       "weight_pct": 7,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
+      },
+      {
+       "metric": "sst_c",
+       "label": "Water temp",
+       "value": "21.2 \u00b0C water",
+       "subscore": 75,
+       "weight_pct": 6,
+       "evidence": "strong",
+       "note": "water temp in the zone"
+      }
+     ]
+    },
+    {
+     "id": "harbour",
+     "name": "Harbour & wharf",
+     "tagline": "Structure, pylons and deep protected water",
+     "tag": "PYLONS & EDGES",
+     "score": 65,
+     "session_mean": 59,
+     "best_session": "dawn",
+     "calibrated": 67,
+     "rank_score": 67,
+     "raw_median": 61.0,
+     "reason": "Low light; prime feeding window; light winds.",
+     "label": "Good",
+     "best_window": "5am\u20138am",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 74,
+       "weight_pct": 16,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "3 kn",
+       "subscore": 79,
+       "weight_pct": 13,
+       "evidence": "strong",
+       "note": "light winds"
+      },
+      {
+       "metric": "sst_c",
+       "label": "Water temp",
+       "value": "21.2 \u00b0C water",
+       "subscore": 78,
+       "weight_pct": 11,
+       "evidence": "strong",
+       "note": "water temp in the zone"
+      },
+      {
+       "metric": "tide_range",
+       "label": "Tidal range",
+       "value": "1.3 m range",
+       "subscore": 61,
+       "weight_pct": 23,
+       "evidence": "strong",
+       "note": ""
+      },
+      {
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "-10.6 hPa/24h",
+       "subscore": 27,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
+      }
+     ]
+    },
+    {
+     "id": "boat",
+     "name": "Boat & offshore",
+     "tagline": "Outside the Heads; reefs, FADs and open water",
+     "tag": "REEFS & OPEN WATER",
+     "score": 72,
+     "session_mean": 63,
+     "best_session": "dawn",
+     "calibrated": 62,
+     "rank_score": 77,
+     "raw_median": 71.0,
+     "reason": "Light winds; workable wash.",
+     "label": "Good",
+     "best_window": "5am\u20138am",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "3 kn",
+       "subscore": 91,
+       "weight_pct": 23,
+       "evidence": "strong",
+       "note": "light winds"
+      },
+      {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "0.6 m swell",
+       "subscore": 81,
+       "weight_pct": 29,
+       "evidence": "strong",
+       "note": "workable wash"
+      },
+      {
+       "metric": "sst_c",
+       "label": "Water temp",
+       "value": "21.2 \u00b0C water",
+       "subscore": 78,
+       "weight_pct": 12,
+       "evidence": "strong",
+       "note": "water temp in the zone"
+      },
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 76,
+       "weight_pct": 10,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "-10.6 hPa/24h",
+       "subscore": 20,
+       "weight_pct": 5,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
+      }
+     ]
+    }
+   ],
+   "species": [
+    {
+     "id": "kingfish",
+     "name": "Yellowtail kingfish",
+     "tag": "HARBOUR REEFS",
+     "score": 72,
+     "session_mean": 67,
+     "best_session": "dawn",
+     "calibrated": 78,
+     "label": "Good",
+     "environment": "boat",
+     "environment_name": "Boat & offshore",
+     "best_window": "5am\u20138am",
+     "reason": "Boat & offshore, 5am\u20138am. Water temp in the zone; peak season.",
+     "rank_score": 73
+    },
+    {
+     "id": "snapper",
+     "name": "Snapper",
+     "tag": "REEF STRUCTURE",
+     "score": 64,
+     "session_mean": 60,
+     "best_session": "dawn",
+     "calibrated": 69,
+     "label": "Good",
+     "environment": "boat",
+     "environment_name": "Boat & offshore",
+     "best_window": "5am\u20138am",
+     "reason": "Boat & offshore, 5am\u20138am. Peak season; low light; prime feeding window.",
+     "rank_score": 71
+    },
+    {
+     "id": "squid",
+     "name": "Southern calamari",
+     "tag": "HARBOUR WEED BEDS",
+     "score": 66,
+     "session_mean": 62,
      "best_session": "dawn",
      "calibrated": 68,
-     "rank_score": 70,
+     "label": "Good",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Runoff has coloured the water nicely; low light; prime feeding window.",
+     "rank_score": 67
+    },
+    {
+     "id": "yakkas",
+     "name": "Yellowtail (yakkas)",
+     "tag": "HARBOUR",
+     "score": 63,
+     "session_mean": 61,
+     "best_session": "evening",
+     "calibrated": 67,
+     "label": "Good",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "8pm\u201311pm",
+     "reason": "Harbour & wharf, 8pm\u201311pm. Low light; prime feeding window; runoff has coloured the water nicely.",
+     "rank_score": 66
+    },
+    {
+     "id": "salmon",
+     "name": "Australian salmon",
+     "tag": "SURF WORKUPS",
+     "score": 64,
+     "session_mean": 62,
+     "best_session": "dusk",
+     "calibrated": 69,
+     "label": "Good",
+     "environment": "beach",
+     "environment_name": "Beach",
+     "best_window": "5pm\u20138pm",
+     "reason": "Beach, 5pm\u20138pm. Peak season; big spring tides moving plenty of water.",
+     "rank_score": 65
+    },
+    {
+     "id": "whiting",
+     "name": "Sand whiting",
+     "tag": "SAND FLATS",
+     "score": 63,
+     "session_mean": 61,
+     "best_session": "dawn",
+     "calibrated": 68,
+     "label": "Good",
+     "environment": "beach",
+     "environment_name": "Beach",
+     "best_window": "5am\u20138am",
+     "reason": "Beach, 5am\u20138am. Peak season; low light; prime feeding window.",
+     "rank_score": 65
+    },
+    {
+     "id": "luderick",
+     "name": "Luderick (blackfish)",
+     "tag": "WEED & LEDGES",
+     "score": 58,
+     "session_mean": 58,
+     "best_session": "morning",
+     "calibrated": 60,
+     "label": "Good",
+     "environment": "rock",
+     "environment_name": "Rock",
+     "best_window": "8am\u201311am",
+     "reason": "Rock, 8am\u201311am. Onshore breeze stirring the wash; big spring tides moving plenty of water.",
+     "rank_score": 63
+    },
+    {
+     "id": "mulloway",
+     "name": "Mulloway (jewfish)",
+     "tag": "ESTUARY HOLES",
+     "score": 62,
+     "session_mean": 57,
+     "best_session": "late_night",
+     "calibrated": 62,
+     "label": "Good",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "11pm\u20132am",
+     "reason": "Estuary, 11pm\u20132am. Low light; prime feeding window; big spring tides moving plenty of water.",
+     "rank_score": 62
+    },
+    {
+     "id": "trevally",
+     "name": "Silver trevally",
+     "tag": "WHARF PYLONS",
+     "score": 55,
+     "session_mean": 53,
+     "best_session": "dawn",
+     "calibrated": 60,
+     "label": "Good",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; pressure swinging hard after a change.",
+     "rank_score": 62
+    },
+    {
+     "id": "flathead",
+     "name": "Dusky flathead",
+     "tag": "SAND AMBUSH",
+     "score": 62,
+     "session_mean": 61,
+     "best_session": "dawn",
+     "calibrated": 65,
+     "label": "Good",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "5am\u20138am",
+     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone.",
+     "rank_score": 62
+    },
+    {
+     "id": "bream",
+     "name": "Bream",
+     "tag": "HARBOUR STRUCTURE",
+     "score": 60,
+     "session_mean": 58,
+     "best_session": "dawn",
+     "calibrated": 65,
+     "label": "Good",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Peak season; water temp in the zone.",
+     "rank_score": 61
+    },
+    {
+     "id": "tailor",
+     "name": "Tailor",
+     "tag": "BEACH GUTTERS",
+     "score": 51,
+     "session_mean": 51,
+     "best_session": "dusk",
+     "calibrated": 54,
+     "label": "Fair",
+     "environment": "beach",
+     "environment_name": "Beach",
+     "best_window": "5pm\u20138pm",
+     "reason": "Beach, 5pm\u20138pm. Off season; workable wash.",
+     "rank_score": 59
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "Tue",
+   "headline": "Offshore first today: light winds. Rock holds too. Overall day 62. Top target: Yellowtail kingfish (68).",
+   "summary": {
+    "sunrise": "05:37",
+    "sunset": "19:56",
+    "moon_name": "New moon",
+    "moon_illum": 0.02,
+    "tide_events": [
+     {
+      "time": "01:15",
+      "type": "low",
+      "height": -0.29
+     },
+     {
+      "time": "07:51",
+      "type": "high",
+      "height": 0.9
+     },
+     {
+      "time": "14:30",
+      "type": "low",
+      "height": -0.36
+     },
+     {
+      "time": "20:30",
+      "type": "high",
+      "height": 0.51
+     }
+    ],
+    "tide_range": 1.24,
+    "swell_max": 1.7,
+    "swell_period": 8.5,
+    "wind_max_kn": 14.0,
+    "pressure": 1019.2,
+    "pressure_trend": 14.2,
+    "rain_24h": 0.9,
+    "rain_72h": 0.9,
+    "rain_today": 0.0,
+    "sst": 21.0
+   },
+   "tide_curve": [
+    {
+     "t": "00:00",
+     "h": -0.2
+    },
+    {
+     "t": "01:00",
+     "h": -0.29
+    },
+    {
+     "t": "02:00",
+     "h": -0.26
+    },
+    {
+     "t": "03:00",
+     "h": -0.11
+    },
+    {
+     "t": "04:00",
+     "h": 0.13
+    },
+    {
+     "t": "05:00",
+     "h": 0.41
+    },
+    {
+     "t": "06:00",
+     "h": 0.67
+    },
+    {
+     "t": "07:00",
+     "h": 0.85
+    },
+    {
+     "t": "08:00",
+     "h": 0.9
+    },
+    {
+     "t": "09:00",
+     "h": 0.81
+    },
+    {
+     "t": "10:00",
+     "h": 0.6
+    },
+    {
+     "t": "11:00",
+     "h": 0.32
+    },
+    {
+     "t": "12:00",
+     "h": 0.03
+    },
+    {
+     "t": "13:00",
+     "h": -0.21
+    },
+    {
+     "t": "14:00",
+     "h": -0.34
+    },
+    {
+     "t": "15:00",
+     "h": -0.34
+    },
+    {
+     "t": "16:00",
+     "h": -0.22
+    },
+    {
+     "t": "17:00",
+     "h": -0.02
+    },
+    {
+     "t": "18:00",
+     "h": 0.2
+    },
+    {
+     "t": "19:00",
+     "h": 0.39
+    },
+    {
+     "t": "20:00",
+     "h": 0.5
+    },
+    {
+     "t": "21:00",
+     "h": 0.5
+    },
+    {
+     "t": "22:00",
+     "h": 0.4
+    },
+    {
+     "t": "23:00",
+     "h": 0.23
+    }
+   ],
+   "environments": [
+    {
+     "id": "rock",
+     "name": "Rock",
+     "tagline": "Ledges and headland washes",
+     "tag": "LEDGES & WASHES",
+     "score": 66,
+     "session_mean": 61,
+     "best_session": "dawn",
+     "calibrated": 66,
+     "rank_score": 68,
      "raw_median": 62.0,
      "reason": "Workable wash; low light; prime feeding window. A small tide is taking the edge off today.",
+     "label": "Good",
+     "best_window": "5am\u20138am",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "1.1 m swell",
+       "subscore": 80,
+       "weight_pct": 30,
+       "evidence": "strong",
+       "note": "workable wash"
+      },
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 74,
+       "weight_pct": 14,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "wind_onshore_kn",
+       "label": "Onshore wind",
+       "value": "+1 kn onshore",
+       "subscore": 74,
+       "weight_pct": 10,
+       "evidence": "moderate",
+       "note": "onshore breeze stirring the wash"
+      },
+      {
+       "metric": "swell_period_s",
+       "label": "Swell period",
+       "value": "8 s period",
+       "subscore": 71,
+       "weight_pct": 8,
+       "evidence": "strong",
+       "note": "manageable period"
+      },
+      {
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "+14.2 hPa/24h",
+       "subscore": 22,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
+      }
+     ]
+    },
+    {
+     "id": "beach",
+     "name": "Beach",
+     "tagline": "Gutters, banks and the surf zone",
+     "tag": "GUTTERS & BANKS",
+     "score": 60,
+     "session_mean": 57,
+     "best_session": "dawn",
+     "calibrated": 63,
+     "rank_score": 62,
+     "raw_median": 57.0,
+     "reason": "Workable wash; low light; prime feeding window. A small tide is taking the edge off today.",
+     "label": "Good",
+     "best_window": "5am\u20138am",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "1.1 m swell",
+       "subscore": 72,
+       "weight_pct": 24,
+       "evidence": "strong",
+       "note": "workable wash"
+      },
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 71,
+       "weight_pct": 16,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "wind_onshore_kn",
+       "label": "Onshore wind",
+       "value": "+1 kn onshore",
+       "subscore": 62,
+       "weight_pct": 15,
+       "evidence": "moderate",
+       "note": "onshore breeze stirring the wash"
+      },
+      {
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "+14.2 hPa/24h",
+       "subscore": 22,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
+      },
+      {
+       "metric": "swell_period_s",
+       "label": "Swell period",
+       "value": "8 s period",
+       "subscore": 67,
+       "weight_pct": 8,
+       "evidence": "strong",
+       "note": "manageable period"
+      }
+     ]
+    },
+    {
+     "id": "estuary",
+     "name": "Estuary",
+     "tagline": "Rivers, bays and the brackish reaches",
+     "tag": "RIVERS & REACHES",
+     "score": 56,
+     "session_mean": 51,
+     "best_session": "dawn",
+     "calibrated": 60,
+     "rank_score": 58,
+     "raw_median": 58.0,
+     "reason": "Light winds; low light; prime feeding window. Dead neap tide is holding the whole day back.",
+     "label": "Good",
+     "best_window": "5am\u20138am",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "1 kn",
+       "subscore": 79,
+       "weight_pct": 12,
+       "evidence": "strong",
+       "note": "light winds"
+      },
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 70,
+       "weight_pct": 14,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "+14.2 hPa/24h",
+       "subscore": 22,
+       "weight_pct": 7,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
+      },
+      {
+       "metric": "tide_range",
+       "label": "Tidal range",
+       "value": "1.2 m range",
+       "subscore": 61,
+       "weight_pct": 18,
+       "evidence": "strong",
+       "note": ""
+      },
+      {
+       "metric": "rain_72h",
+       "label": "Rain (72h)",
+       "value": "1 mm/72h",
+       "subscore": 43,
+       "weight_pct": 24,
+       "evidence": "moderate",
+       "note": "system blown out with dirty flood water"
+      }
+     ]
+    },
+    {
+     "id": "harbour",
+     "name": "Harbour & wharf",
+     "tagline": "Structure, pylons and deep protected water",
+     "tag": "PYLONS & EDGES",
+     "score": 62,
+     "session_mean": 57,
+     "best_session": "dawn",
+     "calibrated": 64,
+     "rank_score": 64,
+     "raw_median": 61.0,
+     "reason": "Light winds; low light; prime feeding window. Dead neap tide is holding the whole day back.",
+     "label": "Good",
+     "best_window": "5am\u20138am",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "1 kn",
+       "subscore": 82,
+       "weight_pct": 13,
+       "evidence": "strong",
+       "note": "light winds"
+      },
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 74,
+       "weight_pct": 16,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "sst_c",
+       "label": "Water temp",
+       "value": "21.0 \u00b0C water",
+       "subscore": 78,
+       "weight_pct": 11,
+       "evidence": "strong",
+       "note": "water temp in the zone"
+      },
+      {
+       "metric": "tide_range",
+       "label": "Tidal range",
+       "value": "1.2 m range",
+       "subscore": 59,
+       "weight_pct": 23,
+       "evidence": "strong",
+       "note": ""
+      },
+      {
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "+14.2 hPa/24h",
+       "subscore": 22,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
+      }
+     ]
+    },
+    {
+     "id": "boat",
+     "name": "Boat & offshore",
+     "tagline": "Outside the Heads; reefs, FADs and open water",
+     "tag": "REEFS & OPEN WATER",
+     "score": 73,
+     "session_mean": 67,
+     "best_session": "dawn",
+     "calibrated": 65,
+     "rank_score": 78,
+     "raw_median": 71.0,
+     "reason": "Light winds; workable wash.",
+     "label": "Good",
+     "best_window": "5am\u20138am",
+     "safety_flag": false,
+     "safety_message": null,
+     "drivers": [
+      {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "1 kn",
+       "subscore": 94,
+       "weight_pct": 23,
+       "evidence": "strong",
+       "note": "light winds"
+      },
+      {
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "1.1 m swell",
+       "subscore": 69,
+       "weight_pct": 29,
+       "evidence": "strong",
+       "note": "workable wash"
+      },
+      {
+       "metric": "sst_c",
+       "label": "Water temp",
+       "value": "21.0 \u00b0C water",
+       "subscore": 77,
+       "weight_pct": 12,
+       "evidence": "strong",
+       "note": "water temp in the zone"
+      },
+      {
+       "metric": "light_phase",
+       "label": "Light",
+       "value": "dawn",
+       "subscore": 76,
+       "weight_pct": 10,
+       "evidence": "strong",
+       "note": "low light; prime feeding window"
+      },
+      {
+       "metric": "pressure",
+       "label": "Barometric pressure",
+       "value": "1022 hPa",
+       "subscore": 72,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "settled high pressure"
+      }
+     ]
+    }
+   ],
+   "species": [
+    {
+     "id": "kingfish",
+     "name": "Yellowtail kingfish",
+     "tag": "HARBOUR REEFS",
+     "score": 68,
+     "session_mean": 64,
+     "best_session": "dawn",
+     "calibrated": 68,
+     "label": "Good",
+     "environment": "boat",
+     "environment_name": "Boat & offshore",
+     "best_window": "5am\u20138am",
+     "reason": "Boat & offshore, 5am\u20138am. Water temp in the zone; peak season. A small tide is taking the edge off today.",
+     "rank_score": 70
+    },
+    {
+     "id": "snapper",
+     "name": "Snapper",
+     "tag": "REEF STRUCTURE",
+     "score": 61,
+     "session_mean": 58,
+     "best_session": "dawn",
+     "calibrated": 65,
+     "label": "Good",
+     "environment": "boat",
+     "environment_name": "Boat & offshore",
+     "best_window": "5am\u20138am",
+     "reason": "Boat & offshore, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
+     "rank_score": 70
+    },
+    {
+     "id": "squid",
+     "name": "Southern calamari",
+     "tag": "HARBOUR WEED BEDS",
+     "score": 63,
+     "session_mean": 60,
+     "best_session": "dawn",
+     "calibrated": 64,
+     "label": "Good",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Runoff has coloured the water nicely; low light; prime feeding window. A small tide is taking the edge off today.",
+     "rank_score": 64
+    },
+    {
+     "id": "salmon",
+     "name": "Australian salmon",
+     "tag": "SURF WORKUPS",
+     "score": 64,
+     "session_mean": 61,
+     "best_session": "dawn",
+     "calibrated": 69,
+     "label": "Good",
+     "environment": "beach",
+     "environment_name": "Beach",
+     "best_window": "5am\u20138am",
+     "reason": "Beach, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
+     "rank_score": 64
+    },
+    {
+     "id": "yakkas",
+     "name": "Yellowtail (yakkas)",
+     "tag": "HARBOUR",
+     "score": 61,
+     "session_mean": 59,
+     "best_session": "dawn",
+     "calibrated": 65,
+     "label": "Good",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; runoff has coloured the water nicely. A small tide is taking the edge off today.",
+     "rank_score": 63
+    },
+    {
+     "id": "whiting",
+     "name": "Sand whiting",
+     "tag": "SAND FLATS",
+     "score": 61,
+     "session_mean": 59,
+     "best_session": "dawn",
+     "calibrated": 66,
+     "label": "Good",
+     "environment": "beach",
+     "environment_name": "Beach",
+     "best_window": "5am\u20138am",
+     "reason": "Beach, 5am\u20138am. Peak season; workable wash. Dead neap tide is holding the whole day back.",
+     "rank_score": 62
+    },
+    {
+     "id": "luderick",
+     "name": "Luderick (blackfish)",
+     "tag": "WEED & LEDGES",
+     "score": 54,
+     "session_mean": 53,
+     "best_session": "dawn",
+     "calibrated": 56,
+     "label": "Fair",
+     "environment": "rock",
+     "environment_name": "Rock",
+     "best_window": "5am\u20138am",
+     "reason": "Rock, 5am\u20138am. Onshore breeze stirring the wash; off season. A small tide is taking the edge off today.",
+     "rank_score": 61
+    },
+    {
+     "id": "flathead",
+     "name": "Dusky flathead",
+     "tag": "SAND AMBUSH",
+     "score": 60,
+     "session_mean": 58,
+     "best_session": "dawn",
+     "calibrated": 63,
+     "label": "Good",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "5am\u20138am",
+     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
+     "rank_score": 60
+    },
+    {
+     "id": "mulloway",
+     "name": "Mulloway (jewfish)",
+     "tag": "ESTUARY HOLES",
+     "score": 58,
+     "session_mean": 54,
+     "best_session": "late_night",
+     "calibrated": 58,
+     "label": "Good",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "11pm\u20132am",
+     "reason": "Estuary, 11pm\u20132am. Low light; prime feeding window; system blown out with dirty flood water. A small tide is taking the edge off today.",
+     "rank_score": 59
+    },
+    {
+     "id": "bream",
+     "name": "Bream",
+     "tag": "HARBOUR STRUCTURE",
+     "score": 58,
+     "session_mean": 55,
+     "best_session": "dawn",
+     "calibrated": 63,
+     "label": "Good",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "5am\u20138am",
+     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
+     "rank_score": 59
+    },
+    {
+     "id": "trevally",
+     "name": "Silver trevally",
+     "tag": "WHARF PYLONS",
+     "score": 53,
+     "session_mean": 50,
+     "best_session": "dawn",
+     "calibrated": 58,
+     "label": "Good",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; pressure swinging hard after a change. Dead neap tide is holding the whole day back.",
+     "rank_score": 59
+    },
+    {
+     "id": "tailor",
+     "name": "Tailor",
+     "tag": "BEACH GUTTERS",
+     "score": 53,
+     "session_mean": 50,
+     "best_session": "dawn",
+     "calibrated": 57,
+     "label": "Fair",
+     "environment": "beach",
+     "environment_name": "Beach",
+     "best_window": "5am\u20138am",
+     "reason": "Beach, 5am\u20138am. Low light; prime feeding window; off season. A small tide is taking the edge off today.",
+     "rank_score": 58
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "Wed",
+   "headline": "A middling day. Offshore is the pick: workable wash. Rock holds too. Overall day 64. Top target: Yellowtail kingfish (71).",
+   "summary": {
+    "sunrise": "05:37",
+    "sunset": "19:57",
+    "moon_name": "New moon",
+    "moon_illum": 0.0,
+    "tide_events": [
+     {
+      "time": "01:51",
+      "type": "low",
+      "height": -0.13
+     },
+     {
+      "time": "08:30",
+      "type": "high",
+      "height": 1.07
+     },
+     {
+      "time": "15:11",
+      "type": "low",
+      "height": -0.25
+     },
+     {
+      "time": "21:00",
+      "type": "high",
+      "height": 0.52
+     }
+    ],
+    "tide_range": 1.3,
+    "swell_max": 1.0,
+    "swell_period": 5.7,
+    "wind_max_kn": 13.0,
+    "pressure": 1005.5,
+    "pressure_trend": -14.6,
+    "rain_24h": 1.8,
+    "rain_72h": 2.7,
+    "rain_today": 2.4,
+    "sst": 21.3
+   },
+   "tide_curve": [
+    {
+     "t": "00:00",
+     "h": 0.05
+    },
+    {
+     "t": "01:00",
+     "h": -0.08
+    },
+    {
+     "t": "02:00",
+     "h": -0.13
+    },
+    {
+     "t": "03:00",
+     "h": -0.04
+    },
+    {
+     "t": "04:00",
+     "h": 0.15
+    },
+    {
+     "t": "05:00",
+     "h": 0.42
+    },
+    {
+     "t": "06:00",
+     "h": 0.69
+    },
+    {
+     "t": "07:00",
+     "h": 0.92
+    },
+    {
+     "t": "08:00",
+     "h": 1.05
+    },
+    {
+     "t": "09:00",
+     "h": 1.05
+    },
+    {
+     "t": "10:00",
+     "h": 0.91
+    },
+    {
+     "t": "11:00",
+     "h": 0.65
+    },
+    {
+     "t": "12:00",
+     "h": 0.35
+    },
+    {
+     "t": "13:00",
+     "h": 0.06
+    },
+    {
+     "t": "14:00",
+     "h": -0.16
+    },
+    {
+     "t": "15:00",
+     "h": -0.25
+    },
+    {
+     "t": "16:00",
+     "h": -0.21
+    },
+    {
+     "t": "17:00",
+     "h": -0.07
+    },
+    {
+     "t": "18:00",
+     "h": 0.11
+    },
+    {
+     "t": "19:00",
+     "h": 0.31
+    },
+    {
+     "t": "20:00",
+     "h": 0.46
+    },
+    {
+     "t": "21:00",
+     "h": 0.52
+    },
+    {
+     "t": "22:00",
+     "h": 0.46
+    },
+    {
+     "t": "23:00",
+     "h": 0.31
+    }
+   ],
+   "environments": [
+    {
+     "id": "rock",
+     "name": "Rock",
+     "tagline": "Ledges and headland washes",
+     "tag": "LEDGES & WASHES",
+     "score": 67,
+     "session_mean": 63,
+     "best_session": "dawn",
+     "calibrated": 67,
+     "rank_score": 69,
+     "raw_median": 62.0,
+     "reason": "Workable wash; low light; prime feeding window.",
      "label": "Good",
      "best_window": "5am\u20138am",
      "safety_flag": false,
@@ -4078,8 +4078,8 @@
       {
        "metric": "wind_onshore_kn",
        "label": "Onshore wind",
-       "value": "+0 kn onshore",
-       "subscore": 75,
+       "value": "+1 kn onshore",
+       "subscore": 74,
        "weight_pct": 10,
        "evidence": "moderate",
        "note": "onshore breeze stirring the wash"
@@ -4094,13 +4094,13 @@
        "note": ""
       },
       {
-       "metric": "swell_period_s",
-       "label": "Swell period",
-       "value": "6 s period",
-       "subscore": 64,
-       "weight_pct": 8,
-       "evidence": "strong",
-       "note": "manageable period"
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "-14.6 hPa/24h",
+       "subscore": 27,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
       }
      ]
     },
@@ -4109,27 +4109,18 @@
      "name": "Beach",
      "tagline": "Gutters, banks and the surf zone",
      "tag": "GUTTERS & BANKS",
-     "score": 66,
-     "session_mean": 58,
+     "score": 56,
+     "session_mean": 51,
      "best_session": "evening",
-     "calibrated": 69,
-     "rank_score": 68,
+     "calibrated": 59,
+     "rank_score": 58,
      "raw_median": 57.0,
-     "reason": "Workable wash; low light; prime feeding window. A small tide is taking the edge off today.",
+     "reason": "Low light; prime feeding window; onshore breeze stirring the wash.",
      "label": "Good",
      "best_window": "8pm\u201311pm",
      "safety_flag": false,
      "safety_message": null,
      "drivers": [
-      {
-       "metric": "swell_m",
-       "label": "Swell height",
-       "value": "1.4 m swell",
-       "subscore": 78,
-       "weight_pct": 24,
-       "evidence": "strong",
-       "note": "workable wash"
-      },
       {
        "metric": "light_phase",
        "label": "Light",
@@ -4142,27 +4133,36 @@
       {
        "metric": "wind_onshore_kn",
        "label": "Onshore wind",
-       "value": "+5 kn onshore",
-       "subscore": 70,
+       "value": "+1 kn onshore",
+       "subscore": 63,
        "weight_pct": 15,
        "evidence": "moderate",
        "note": "onshore breeze stirring the wash"
       },
       {
-       "metric": "tide_range",
-       "label": "Tidal range",
-       "value": "1.3 m range",
-       "subscore": 56,
-       "weight_pct": 16,
+       "metric": "swell_m",
+       "label": "Swell height",
+       "value": "0.9 m swell",
+       "subscore": 57,
+       "weight_pct": 24,
        "evidence": "strong",
        "note": ""
       },
       {
-       "metric": "swell_period_s",
-       "label": "Swell period",
-       "value": "7 s period",
-       "subscore": 60,
-       "weight_pct": 8,
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "-14.6 hPa/24h",
+       "subscore": 27,
+       "weight_pct": 6,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
+      },
+      {
+       "metric": "tide_range",
+       "label": "Tidal range",
+       "value": "1.3 m range",
+       "subscore": 57,
+       "weight_pct": 16,
        "evidence": "strong",
        "note": ""
       }
@@ -4173,23 +4173,32 @@
      "name": "Estuary",
      "tagline": "Rivers, bays and the brackish reaches",
      "tag": "RIVERS & REACHES",
-     "score": 58,
+     "score": 59,
      "session_mean": 55,
-     "best_session": "evening",
-     "calibrated": 62,
-     "rank_score": 60,
+     "best_session": "dawn",
+     "calibrated": 63,
+     "rank_score": 61,
      "raw_median": 58.0,
-     "reason": "Low light; prime feeding window; big spring tides moving plenty of water. Dead neap tide is holding the whole day back.",
+     "reason": "Light winds; low light; prime feeding window.",
      "label": "Good",
-     "best_window": "8pm\u201311pm",
+     "best_window": "5am\u20138am",
      "safety_flag": false,
      "safety_message": null,
      "drivers": [
       {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "5 kn",
+       "subscore": 74,
+       "weight_pct": 12,
+       "evidence": "strong",
+       "note": "light winds"
+      },
+      {
        "metric": "light_phase",
        "label": "Light",
-       "value": "night",
-       "subscore": 68,
+       "value": "dawn",
+       "subscore": 70,
        "weight_pct": 14,
        "evidence": "strong",
        "note": "low light; prime feeding window"
@@ -4204,31 +4213,22 @@
        "note": "big spring tides moving plenty of water"
       },
       {
-       "metric": "wind_kn",
-       "label": "Wind speed",
-       "value": "10 kn",
-       "subscore": 65,
-       "weight_pct": 12,
-       "evidence": "strong",
-       "note": "light winds"
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1023 hPa",
-       "subscore": 70,
-       "weight_pct": 7,
-       "evidence": "moderate",
-       "note": "settled high pressure"
-      },
-      {
-       "metric": "sst_c",
-       "label": "Water temp",
-       "value": "21.6 \u00b0C water",
-       "subscore": 74,
+       "metric": "tide_speed",
+       "label": "Tide flow",
+       "value": "flow 85% of peak",
+       "subscore": 78,
        "weight_pct": 6,
        "evidence": "strong",
-       "note": "water temp in the zone"
+       "note": "water moving hard"
+      },
+      {
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "-14.6 hPa/24h",
+       "subscore": 27,
+       "weight_pct": 7,
+       "evidence": "moderate",
+       "note": "pressure swinging hard after a change"
       }
      ]
     },
@@ -4243,7 +4243,7 @@
      "calibrated": 66,
      "rank_score": 66,
      "raw_median": 61.0,
-     "reason": "Low light; prime feeding window; water temp in the zone. Dead neap tide is holding the whole day back.",
+     "reason": "Low light; prime feeding window; light winds.",
      "label": "Good",
      "best_window": "5am\u20138am",
      "safety_flag": false,
@@ -4259,10 +4259,19 @@
        "note": "low light; prime feeding window"
       },
       {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "5 kn",
+       "subscore": 75,
+       "weight_pct": 13,
+       "evidence": "strong",
+       "note": "light winds"
+      },
+      {
        "metric": "sst_c",
        "label": "Water temp",
-       "value": "21.5 \u00b0C water",
-       "subscore": 79,
+       "value": "21.0 \u00b0C water",
+       "subscore": 78,
        "weight_pct": 11,
        "evidence": "strong",
        "note": "water temp in the zone"
@@ -4271,28 +4280,19 @@
        "metric": "tide_range",
        "label": "Tidal range",
        "value": "1.3 m range",
-       "subscore": 60,
+       "subscore": 61,
        "weight_pct": 23,
        "evidence": "strong",
        "note": ""
       },
       {
-       "metric": "wind_kn",
-       "label": "Wind speed",
-       "value": "14 kn",
-       "subscore": 60,
-       "weight_pct": 13,
+       "metric": "tide_speed",
+       "label": "Tide flow",
+       "value": "flow 85% of peak",
+       "subscore": 78,
+       "weight_pct": 5,
        "evidence": "strong",
-       "note": ""
-      },
-      {
-       "metric": "rain_72h",
-       "label": "Rain (72h)",
-       "value": "2 mm/72h",
-       "subscore": 65,
-       "weight_pct": 8,
-       "evidence": "moderate",
-       "note": "runoff has coloured the water nicely"
+       "note": "water moving hard"
       }
      ]
     },
@@ -4301,13 +4301,13 @@
      "name": "Boat & offshore",
      "tagline": "Outside the Heads; reefs, FADs and open water",
      "tag": "REEFS & OPEN WATER",
-     "score": 65,
-     "session_mean": 62,
+     "score": 70,
+     "session_mean": 68,
      "best_session": "dawn",
-     "calibrated": 43,
-     "rank_score": 67,
+     "calibrated": 56,
+     "rank_score": 73,
      "raw_median": 71.0,
-     "reason": "Workable wash; water temp in the zone.",
+     "reason": "Workable wash; light winds.",
      "label": "Fair",
      "best_window": "5am\u20138am",
      "safety_flag": false,
@@ -4323,10 +4323,19 @@
        "note": "workable wash"
       },
       {
+       "metric": "wind_kn",
+       "label": "Wind speed",
+       "value": "5 kn",
+       "subscore": 87,
+       "weight_pct": 23,
+       "evidence": "strong",
+       "note": "light winds"
+      },
+      {
        "metric": "sst_c",
        "label": "Water temp",
-       "value": "21.5 \u00b0C water",
-       "subscore": 79,
+       "value": "21.0 \u00b0C water",
+       "subscore": 78,
        "weight_pct": 12,
        "evidence": "strong",
        "note": "water temp in the zone"
@@ -4341,22 +4350,13 @@
        "note": "low light; prime feeding window"
       },
       {
-       "metric": "swell_period_s",
-       "label": "Swell period",
-       "value": "6 s period",
-       "subscore": 37,
-       "weight_pct": 8,
-       "evidence": "strong",
-       "note": "long-period sets surging through"
-      },
-      {
-       "metric": "pressure",
-       "label": "Barometric pressure",
-       "value": "1014 hPa",
-       "subscore": 61,
-       "weight_pct": 6,
+       "metric": "pressure_trend",
+       "label": "Pressure trend (24h)",
+       "value": "-14.6 hPa/24h",
+       "subscore": 20,
+       "weight_pct": 5,
        "evidence": "moderate",
-       "note": ""
+       "note": "pressure swinging hard after a change"
       }
      ]
     }
@@ -4367,60 +4367,150 @@
      "name": "Yellowtail kingfish",
      "tag": "HARBOUR REEFS",
      "score": 71,
-     "session_mean": 67,
+     "session_mean": 68,
      "best_session": "dawn",
      "calibrated": 70,
      "label": "Good",
      "environment": "harbour",
      "environment_name": "Harbour & wharf",
      "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Water temp in the zone; peak season. A small tide is taking the edge off today.",
+     "reason": "Harbour & wharf, 5am\u20138am. Water temp in the zone; peak season.",
      "rank_score": 70
     },
     {
-     "id": "salmon",
-     "name": "Australian salmon",
-     "tag": "SURF WORKUPS",
-     "score": 65,
-     "session_mean": 63,
-     "best_session": "dusk",
-     "calibrated": 70,
+     "id": "snapper",
+     "name": "Snapper",
+     "tag": "REEF STRUCTURE",
+     "score": 62,
+     "session_mean": 60,
+     "best_session": "dawn",
+     "calibrated": 66,
      "label": "Good",
-     "environment": "beach",
-     "environment_name": "Beach",
-     "best_window": "5pm\u20138pm",
-     "reason": "Beach, 5pm\u20138pm. Peak season; workable wash. A small tide is taking the edge off today.",
-     "rank_score": 67
+     "environment": "boat",
+     "environment_name": "Boat & offshore",
+     "best_window": "5am\u20138am",
+     "reason": "Boat & offshore, 5am\u20138am. Peak season; low light; prime feeding window.",
+     "rank_score": 68
     },
     {
      "id": "squid",
      "name": "Southern calamari",
      "tag": "HARBOUR WEED BEDS",
-     "score": 64,
-     "session_mean": 62,
+     "score": 65,
+     "session_mean": 63,
      "best_session": "dawn",
-     "calibrated": 65,
+     "calibrated": 66,
      "label": "Good",
      "environment": "harbour",
      "environment_name": "Harbour & wharf",
      "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Runoff has coloured the water nicely; low light; prime feeding window. A small tide is taking the edge off today.",
+     "reason": "Harbour & wharf, 5am\u20138am. Runoff has coloured the water nicely; low light; prime feeding window.",
      "rank_score": 66
     },
     {
      "id": "yakkas",
      "name": "Yellowtail (yakkas)",
      "tag": "HARBOUR",
-     "score": 64,
-     "session_mean": 62,
-     "best_session": "evening",
-     "calibrated": 69,
+     "score": 63,
+     "session_mean": 61,
+     "best_session": "dawn",
+     "calibrated": 67,
      "label": "Good",
      "environment": "harbour",
      "environment_name": "Harbour & wharf",
-     "best_window": "8pm\u201311pm",
-     "reason": "Harbour & wharf, 8pm\u201311pm. Low light; prime feeding window; runoff has coloured the water nicely. A small tide is taking the edge off today.",
-     "rank_score": 66
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; runoff has coloured the water nicely.",
+     "rank_score": 65
+    },
+    {
+     "id": "luderick",
+     "name": "Luderick (blackfish)",
+     "tag": "WEED & LEDGES",
+     "score": 58,
+     "session_mean": 57,
+     "best_session": "midday",
+     "calibrated": 60,
+     "label": "Good",
+     "environment": "rock",
+     "environment_name": "Rock",
+     "best_window": "11am\u20132pm",
+     "reason": "Rock, 11am\u20132pm. Onshore breeze stirring the wash; big spring tides moving plenty of water.",
+     "rank_score": 64
+    },
+    {
+     "id": "flathead",
+     "name": "Dusky flathead",
+     "tag": "SAND AMBUSH",
+     "score": 63,
+     "session_mean": 61,
+     "best_session": "dawn",
+     "calibrated": 66,
+     "label": "Good",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "5am\u20138am",
+     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone.",
+     "rank_score": 63
+    },
+    {
+     "id": "mulloway",
+     "name": "Mulloway (jewfish)",
+     "tag": "ESTUARY HOLES",
+     "score": 61,
+     "session_mean": 57,
+     "best_session": "late_night",
+     "calibrated": 61,
+     "label": "Good",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "11pm\u201312am",
+     "reason": "Estuary, 11pm\u201312am. Low light; prime feeding window; big spring tides moving plenty of water.",
+     "rank_score": 62
+    },
+    {
+     "id": "salmon",
+     "name": "Australian salmon",
+     "tag": "SURF WORKUPS",
+     "score": 64,
+     "session_mean": 62,
+     "best_session": "dawn",
+     "calibrated": 69,
+     "label": "Good",
+     "environment": "beach",
+     "environment_name": "Beach",
+     "best_window": "5am\u20138am",
+     "reason": "Beach, 5am\u20138am. Peak season; low light; prime feeding window.",
+     "rank_score": 62
+    },
+    {
+     "id": "bream",
+     "name": "Bream",
+     "tag": "HARBOUR STRUCTURE",
+     "score": 60,
+     "session_mean": 57,
+     "best_session": "dawn",
+     "calibrated": 65,
+     "label": "Good",
+     "environment": "estuary",
+     "environment_name": "Estuary",
+     "best_window": "5am\u20138am",
+     "reason": "Estuary, 5am\u20138am. Peak season; water temp in the zone.",
+     "rank_score": 61
+    },
+    {
+     "id": "trevally",
+     "name": "Silver trevally",
+     "tag": "WHARF PYLONS",
+     "score": 55,
+     "session_mean": 52,
+     "best_session": "dawn",
+     "calibrated": 60,
+     "label": "Good",
+     "environment": "harbour",
+     "environment_name": "Harbour & wharf",
+     "best_window": "5am\u20138am",
+     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; pressure swinging hard after a change.",
+     "rank_score": 61
     },
     {
      "id": "whiting",
@@ -4428,119 +4518,29 @@
      "tag": "SAND FLATS",
      "score": 63,
      "session_mean": 62,
-     "best_session": "dusk",
+     "best_session": "dawn",
      "calibrated": 68,
      "label": "Good",
      "environment": "beach",
      "environment_name": "Beach",
-     "best_window": "5pm\u20138pm",
-     "reason": "Beach, 5pm\u20138pm. Peak season; workable wash. Dead neap tide is holding the whole day back.",
-     "rank_score": 66
-    },
-    {
-     "id": "snapper",
-     "name": "Snapper",
-     "tag": "REEF STRUCTURE",
-     "score": 64,
-     "session_mean": 61,
-     "best_session": "dawn",
-     "calibrated": 69,
-     "label": "Good",
-     "environment": "boat",
-     "environment_name": "Boat & offshore",
      "best_window": "5am\u20138am",
-     "reason": "Boat & offshore, 5am\u20138am. Peak season; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 66
-    },
-    {
-     "id": "luderick",
-     "name": "Luderick (blackfish)",
-     "tag": "WEED & LEDGES",
-     "score": 59,
-     "session_mean": 58,
-     "best_session": "morning",
-     "calibrated": 61,
-     "label": "Good",
-     "environment": "rock",
-     "environment_name": "Rock",
-     "best_window": "8am\u201311am",
-     "reason": "Rock, 8am\u201311am. Onshore breeze stirring the wash; low light; prime feeding window. A small tide is taking the edge off today.",
-     "rank_score": 65
-    },
-    {
-     "id": "mulloway",
-     "name": "Mulloway (jewfish)",
-     "tag": "ESTUARY HOLES",
-     "score": 61,
-     "session_mean": 58,
-     "best_session": "late_night",
-     "calibrated": 61,
-     "label": "Good",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "11pm\u201312am",
-     "reason": "Estuary, 11pm\u201312am. Low light; prime feeding window; big spring tides moving plenty of water. A small tide is taking the edge off today.",
-     "rank_score": 62
-    },
-    {
-     "id": "bream",
-     "name": "Bream",
-     "tag": "HARBOUR STRUCTURE",
-     "score": 62,
-     "session_mean": 60,
-     "best_session": "evening",
-     "calibrated": 67,
-     "label": "Good",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "8pm\u201311pm",
-     "reason": "Estuary, 8pm\u201311pm. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
-     "rank_score": 62
-    },
-    {
-     "id": "trevally",
-     "name": "Silver trevally",
-     "tag": "WHARF PYLONS",
-     "score": 56,
-     "session_mean": 54,
-     "best_session": "dawn",
-     "calibrated": 61,
-     "label": "Good",
-     "environment": "harbour",
-     "environment_name": "Harbour & wharf",
-     "best_window": "5am\u20138am",
-     "reason": "Harbour & wharf, 5am\u20138am. Low light; prime feeding window; off season. Dead neap tide is holding the whole day back.",
-     "rank_score": 62
-    },
-    {
-     "id": "flathead",
-     "name": "Dusky flathead",
-     "tag": "SAND AMBUSH",
-     "score": 62,
-     "session_mean": 62,
-     "best_session": "dusk",
-     "calibrated": 65,
-     "label": "Good",
-     "environment": "estuary",
-     "environment_name": "Estuary",
-     "best_window": "5pm\u20138pm",
-     "reason": "Estuary, 5pm\u20138pm. Peak season; water temp in the zone. Dead neap tide is holding the whole day back.",
-     "rank_score": 62
+     "reason": "Beach, 5am\u20138am. Peak season; workable wash.",
+     "rank_score": 61
     },
     {
      "id": "tailor",
      "name": "Tailor",
      "tag": "BEACH GUTTERS",
-     "score": 53,
-     "session_mean": 53,
+     "score": 52,
+     "session_mean": 50,
      "best_session": "dawn",
-     "calibrated": 57,
+     "calibrated": 56,
      "label": "Fair",
      "environment": "beach",
      "environment_name": "Beach",
      "best_window": "5am\u20138am",
-     "reason": "Beach, 5am\u20138am. Low light; prime feeding window; off season. A small tide is taking the edge off today.",
-     "rank_score": 61
+     "reason": "Beach, 5am\u20138am. Low light; prime feeding window; off season.",
+     "rank_score": 56
     }
    ]
   }
